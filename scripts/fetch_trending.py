@@ -25,6 +25,43 @@ BOARDS = {
     "rust": "https://github.com/trending/rust?since=daily",
 }
 
+SEARCH_API = "https://api.github.com/search/repositories"
+
+
+def fetch_android():
+    """安卓开源榜：GitHub Search API 取 topic:android 的 Kotlin/Java 高星项目。"""
+    import requests
+
+    hdrs = {"Accept": "application/vnd.github+json", "User-Agent": "oss-rankings-bot"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        hdrs["Authorization"] = "Bearer " + token
+
+    merged = {}
+    for lang in ("kotlin", "java"):
+        q = "topic:android language:%s stars:>3000" % lang
+        r = requests.get(
+            SEARCH_API,
+            params={"q": q, "sort": "stars", "order": "desc", "per_page": 15},
+            headers=hdrs,
+            timeout=25,
+        )
+        r.raise_for_status()
+        for it in r.json().get("items", []):
+            name = it["full_name"]
+            if name in merged:
+                continue
+            stars = it.get("stargazers_count", 0)
+            merged[name] = {
+                "name": name,
+                "desc": (it.get("description") or "").strip(),
+                "lang": it.get("language") or "",
+                "total": "{:,}".format(stars),
+                "today": "",
+                "stars": stars,
+            }
+    return sorted(merged.values(), key=lambda x: x["stars"], reverse=True)[:15]
+
 
 def fetch(url):
     import requests
@@ -89,6 +126,13 @@ def main():
             sys.exit(1)
         print("部分榜单失败：", errors)
 
+    # 安卓开源榜（GitHub Search API，独立抓取，失败不影响其它榜）
+    try:
+        all_data["android"] = fetch_android()
+    except Exception as e:  # noqa: BLE001
+        errors.append("android: %s" % e)
+        print("安卓榜抓取失败：", e)
+
     old = {}
     if os.path.exists(SNAPSHOT):
         try:
@@ -99,14 +143,22 @@ def main():
 
     new_repos, movers = [], []
     for key, repos in all_data.items():
+        # 新加入的榜单（上次快照里没有）先建立基线，不当作「新上榜」刷屏
+        if old and key not in old:
+            print(f"新榜单 {key} 建立基线")
+            continue
         old_names = {r["name"] for r in old.get(key, [])}
         old_rank = {r["name"]: i + 1 for i, r in enumerate(old.get(key, []))}
+        old_stars = {r["name"]: r.get("stars", 0) for r in old.get(key, [])}
         for i, r in enumerate(repos):
             n = r["name"]
             if old and n not in old_names:
                 new_repos.append({**r, "board": key})
             if n in old_rank and old_rank[n] > i + 1:
                 movers.append({**r, "board": key, "up": old_rank[n] - (i + 1)})
+            # 安卓榜有总 Star 数，可直接算 Star 增量当作「today」
+            if key == "android" and old_stars.get(n) and r.get("stars", 0) > old_stars[n]:
+                r["today"] = "+{:,}".format(r["stars"] - old_stars[n])
 
     new_repos = dedup(sorted(new_repos, key=lambda x: star_num(x["today"]), reverse=True))[:8]
     movers = dedup(sorted(movers, key=lambda x: x["up"], reverse=True))[:8]

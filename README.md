@@ -1,6 +1,6 @@
 # OSS Rankings · 开源项目榜单每日自动更新
 
-用 GitHub Actions 每天定时抓取 GitHub Trending（总榜 + Python / Java / Go / Rust 分榜），
+用 GitHub Actions 每天定时抓取 GitHub Trending（总榜 + Python / Java / Go / Rust 分榜）和 Android 开源榜（topic:android 的 Kotlin / Java 高星项目），
 与上次快照对比后输出 `data.json`，供书签导航页的更新提醒横幅读取。
 
 ## 目录结构

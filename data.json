@@ -1,5 +1,5 @@
 {
-  "lastUpdate": "2026-12-16 20:42",
+  "lastUpdate": "2026-12-16 20:44",
   "summary": "榜单已更新 · 暂无明显变化",
   "isFirst": false,
   "newRepos": [],
@@ -10,6 +10,7 @@
     "python": 12,
     "java": 22,
     "go": 22,
-    "rust": 12
+    "rust": 12,
+    "android": 15
   }
 }

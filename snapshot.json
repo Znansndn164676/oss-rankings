@@ -4,21 +4,21 @@
       "name": "openai/plugins",
       "desc": "OpenAI Plugins",
       "lang": "JavaScript",
-      "total": "9,527",
+      "total": "9,529",
       "today": "621 stars today"
     },
     {
       "name": "danieldaeschle/rusty-teams",
       "desc": "A fast, native Microsoft Teams chat client.",
       "lang": "Rust",
-      "total": "2,258",
+      "total": "2,261",
       "today": "830 stars today"
     },
     {
       "name": "heygen-com/hyperframes",
       "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "lang": "TypeScript",
-      "total": "107,842",
+      "total": "107,845",
       "today": "2,126 stars today"
     },
     {
@@ -32,35 +32,35 @@
       "name": "mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "lang": "Shell",
-      "total": "349,021",
+      "total": "349,022",
       "today": "1,313 stars today"
     },
     {
       "name": "BitterSecurity/Decepticon",
       "desc": "Autonomous Hacking Agent for Red Team",
       "lang": "Python",
-      "total": "17,225",
+      "total": "17,227",
       "today": "2,615 stars today"
     },
     {
       "name": "Zaneris/passenger",
       "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "lang": "C#",
-      "total": "1,680",
+      "total": "1,681",
       "today": "521 stars today"
     },
     {
       "name": "horizon-rust/horizon",
       "desc": "Minecraft 26.3 rewritten in Rust.",
       "lang": "Rust",
-      "total": "14,499",
+      "total": "14,501",
       "today": "1,040 stars today"
     },
     {
       "name": "jamwithai/production-agentic-rag-course",
       "desc": "",
       "lang": "Python",
-      "total": "10,701",
+      "total": "10,702",
       "today": "170 stars today"
     },
     {
@@ -90,14 +90,14 @@
       "name": "BitterSecurity/Decepticon",
       "desc": "Autonomous Hacking Agent for Red Team",
       "lang": "Python",
-      "total": "17,225",
+      "total": "17,229",
       "today": "2,615 stars today"
     },
     {
       "name": "jamwithai/production-agentic-rag-course",
       "desc": "",
       "lang": "Python",
-      "total": "10,701",
+      "total": "10,702",
       "today": "170 stars today"
     },
     {
@@ -160,7 +160,7 @@
       "name": "apache/superset",
       "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
       "lang": "Python",
-      "total": "75,966",
+      "total": "75,967",
       "today": "35 stars today"
     },
     {
@@ -218,7 +218,7 @@
       "name": "WebGoat/WebGoat",
       "desc": "WebGoat is a deliberately insecure application",
       "lang": "Java",
-      "total": "9,536",
+      "total": "9,537",
       "today": "3 stars today"
     },
     {
@@ -332,14 +332,14 @@
       "name": "aquasecurity/trivy",
       "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "lang": "Go",
-      "total": "40,313",
+      "total": "40,314",
       "today": "48 stars today"
     },
     {
       "name": "gofiber/fiber",
       "desc": "⚡️ Express inspired web framework written in Go",
       "lang": "Go",
-      "total": "40,483",
+      "total": "40,485",
       "today": "27 stars today"
     },
     {
@@ -458,7 +458,7 @@
       "name": "yetone/magpie",
       "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "lang": "Go",
-      "total": "49,414",
+      "total": "49,418",
       "today": "404 stars today"
     },
     {
@@ -488,21 +488,21 @@
       "name": "danieldaeschle/rusty-teams",
       "desc": "A fast, native Microsoft Teams chat client.",
       "lang": "Rust",
-      "total": "2,258",
+      "total": "2,262",
       "today": "830 stars today"
     },
     {
       "name": "horizon-rust/horizon",
       "desc": "Minecraft 26.3 rewritten in Rust.",
       "lang": "Rust",
-      "total": "14,499",
+      "total": "14,502",
       "today": "1,040 stars today"
     },
     {
       "name": "ardia-browser/ardia",
       "desc": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "lang": "Rust",
-      "total": "4,399",
+      "total": "4,401",
       "today": "166 stars today"
     },
     {
@@ -567,6 +567,128 @@
       "lang": "Rust",
       "total": "639",
       "today": "31 stars today"
+    }
+  ],
+  "android": [
+    {
+      "name": "2dust/v2rayNG",
+      "desc": "A V2Ray client for Android, support Xray core and v2fly core",
+      "lang": "Kotlin",
+      "total": "67,842",
+      "today": "",
+      "stars": 67842
+    },
+    {
+      "name": "termux/termux-app",
+      "desc": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
+      "lang": "Java",
+      "total": "67,176",
+      "today": "",
+      "stars": 67176
+    },
+    {
+      "name": "skylot/jadx",
+      "desc": "Dex to Java decompiler",
+      "lang": "Java",
+      "total": "52,362",
+      "today": "",
+      "stars": 52362
+    },
+    {
+      "name": "team-spotube/spotube",
+      "desc": "🎧 Open source music streaming app! Available for both desktop & mobile!",
+      "lang": "Kotlin",
+      "total": "51,386",
+      "today": "",
+      "stars": 51386
+    },
+    {
+      "name": "lysine-dev/okhttp",
+      "desc": "A meticulous HTTP client for the JVM, Android, and GraalVM.",
+      "lang": "Kotlin",
+      "total": "47,142",
+      "today": "",
+      "stars": 47142
+    },
+    {
+      "name": "gkd-kit/gkd",
+      "desc": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
+      "lang": "Kotlin",
+      "total": "46,467",
+      "today": "",
+      "stars": 46467
+    },
+    {
+      "name": "android/architecture-samples",
+      "desc": "A collection of samples to discuss and showcase different architectural tools and patterns for Android apps.",
+      "lang": "Kotlin",
+      "total": "45,928",
+      "today": "",
+      "stars": 45928
+    },
+    {
+      "name": "lysine-dev/retrofit",
+      "desc": "A type-safe HTTP client for Android and the JVM",
+      "lang": "Java",
+      "total": "43,943",
+      "today": "",
+      "stars": 43943
+    },
+    {
+      "name": "TeamNewPipe/NewPipe",
+      "desc": "A libre lightweight streaming front-end for Android.",
+      "lang": "Java",
+      "total": "41,458",
+      "today": "",
+      "stars": 41458
+    },
+    {
+      "name": "PhilJay/MPAndroidChart",
+      "desc": "A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations.",
+      "lang": "Kotlin",
+      "total": "38,176",
+      "today": "",
+      "stars": 38176
+    },
+    {
+      "name": "yuliskov/SmartTube",
+      "desc": "Browse media content with your own rules on Android TV",
+      "lang": "Java",
+      "total": "37,265",
+      "today": "",
+      "stars": 37265
+    },
+    {
+      "name": "shadowsocks/shadowsocks-android",
+      "desc": "A shadowsocks client for Android",
+      "lang": "Kotlin",
+      "total": "36,890",
+      "today": "",
+      "stars": 36890
+    },
+    {
+      "name": "airbnb/lottie-android",
+      "desc": "Render After Effects animations natively on Android and iOS, Web, and React Native",
+      "lang": "Java",
+      "total": "35,804",
+      "today": "",
+      "stars": 35804
+    },
+    {
+      "name": "zxing/zxing",
+      "desc": "ZXing (\"Zebra Crossing\") barcode scanning library for Java, Android",
+      "lang": "Java",
+      "total": "34,403",
+      "today": "",
+      "stars": 34403
+    },
+    {
+      "name": "Blankj/AndroidUtilCode",
+      "desc": ":fire: Android developers should collect the following utils(updating).",
+      "lang": "Java",
+      "total": "33,579",
+      "today": "",
+      "stars": 33579
     }
   ]
 }
