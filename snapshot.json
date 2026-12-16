@@ -4,84 +4,84 @@
       "name": "openai/plugins",
       "desc": "OpenAI Plugins",
       "lang": "JavaScript",
-      "total": "9,529",
+      "total": "9,535",
       "today": "621 stars today"
     },
     {
       "name": "danieldaeschle/rusty-teams",
       "desc": "A fast, native Microsoft Teams chat client.",
       "lang": "Rust",
-      "total": "2,261",
+      "total": "2,266",
       "today": "830 stars today"
     },
     {
       "name": "heygen-com/hyperframes",
       "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "lang": "TypeScript",
-      "total": "107,845",
+      "total": "107,853",
       "today": "2,126 stars today"
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
       "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
       "lang": "HTML",
-      "total": "70,727",
+      "total": "70,732",
       "today": "160 stars today"
     },
     {
       "name": "mattpocock/skills",
       "desc": "Skills for Real Engineers. Straight from my .agents directory.",
       "lang": "Shell",
-      "total": "349,022",
+      "total": "349,028",
       "today": "1,313 stars today"
     },
     {
       "name": "BitterSecurity/Decepticon",
       "desc": "Autonomous Hacking Agent for Red Team",
       "lang": "Python",
-      "total": "17,227",
+      "total": "17,233",
       "today": "2,615 stars today"
     },
     {
       "name": "Zaneris/passenger",
       "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
       "lang": "C#",
-      "total": "1,681",
+      "total": "1,684",
       "today": "521 stars today"
     },
     {
       "name": "horizon-rust/horizon",
       "desc": "Minecraft 26.3 rewritten in Rust.",
       "lang": "Rust",
-      "total": "14,501",
+      "total": "14,505",
       "today": "1,040 stars today"
     },
     {
       "name": "jamwithai/production-agentic-rag-course",
       "desc": "",
       "lang": "Python",
-      "total": "10,702",
+      "total": "10,706",
       "today": "170 stars today"
     },
     {
       "name": "vllm-project/vllm-ascend",
       "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "lang": "Python",
-      "total": "3,300",
+      "total": "3,301",
       "today": "6 stars today"
     },
     {
       "name": "aquasecurity/trivy",
       "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "lang": "Go",
-      "total": "40,313",
+      "total": "40,315",
       "today": "48 stars today"
     },
     {
       "name": "gofiber/fiber",
       "desc": "⚡️ Express inspired web framework written in Go",
       "lang": "Go",
-      "total": "40,483",
+      "total": "40,486",
       "today": "27 stars today"
     }
   ],
@@ -90,21 +90,21 @@
       "name": "BitterSecurity/Decepticon",
       "desc": "Autonomous Hacking Agent for Red Team",
       "lang": "Python",
-      "total": "17,229",
+      "total": "17,233",
       "today": "2,615 stars today"
     },
     {
       "name": "jamwithai/production-agentic-rag-course",
       "desc": "",
       "lang": "Python",
-      "total": "10,702",
+      "total": "10,706",
       "today": "170 stars today"
     },
     {
       "name": "vllm-project/vllm-ascend",
       "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "lang": "Python",
-      "total": "3,300",
+      "total": "3,301",
       "today": "6 stars today"
     },
     {
@@ -139,7 +139,7 @@
       "name": "google-research/timesfm",
       "desc": "TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.",
       "lang": "Python",
-      "total": "36,444",
+      "total": "36,443",
       "today": "56 stars today"
     },
     {
@@ -167,7 +167,7 @@
       "name": "odoo/odoo",
       "desc": "Odoo. Open Source Apps To Grow Your Business.",
       "lang": "Python",
-      "total": "56,521",
+      "total": "56,522",
       "today": "22 stars today"
     }
   ],
@@ -218,7 +218,7 @@
       "name": "WebGoat/WebGoat",
       "desc": "WebGoat is a deliberately insecure application",
       "lang": "Java",
-      "total": "9,537",
+      "total": "9,538",
       "today": "3 stars today"
     },
     {
@@ -332,14 +332,14 @@
       "name": "aquasecurity/trivy",
       "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "lang": "Go",
-      "total": "40,314",
+      "total": "40,315",
       "today": "48 stars today"
     },
     {
       "name": "gofiber/fiber",
       "desc": "⚡️ Express inspired web framework written in Go",
       "lang": "Go",
-      "total": "40,485",
+      "total": "40,486",
       "today": "27 stars today"
     },
     {
@@ -367,7 +367,7 @@
       "name": "BaaRai/ARTEX",
       "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "lang": "Go",
-      "total": "43,503",
+      "total": "43,510",
       "today": "1,303 stars today"
     },
     {
@@ -388,7 +388,7 @@
       "name": "HelixDB/helix-foundry",
       "desc": "Connect your company's data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.",
       "lang": "Go",
-      "total": "2,690",
+      "total": "2,691",
       "today": "80 stars today"
     },
     {
@@ -458,7 +458,7 @@
       "name": "yetone/magpie",
       "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "lang": "Go",
-      "total": "49,418",
+      "total": "49,419",
       "today": "404 stars today"
     },
     {
@@ -488,14 +488,14 @@
       "name": "danieldaeschle/rusty-teams",
       "desc": "A fast, native Microsoft Teams chat client.",
       "lang": "Rust",
-      "total": "2,262",
+      "total": "2,266",
       "today": "830 stars today"
     },
     {
       "name": "horizon-rust/horizon",
       "desc": "Minecraft 26.3 rewritten in Rust.",
       "lang": "Rust",
-      "total": "14,502",
+      "total": "14,505",
       "today": "1,040 stars today"
     },
     {
@@ -509,14 +509,14 @@
       "name": "t8y2/dbx",
       "desc": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "lang": "Rust",
-      "total": "33,526",
+      "total": "33,527",
       "today": "191 stars today"
     },
     {
       "name": "CapSoftware/Cap",
       "desc": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "lang": "Rust",
-      "total": "26,646",
+      "total": "26,647",
       "today": "65 stars today"
     },
     {
@@ -537,7 +537,7 @@
       "name": "rustdesk/rustdesk",
       "desc": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "lang": "Rust",
-      "total": "135,731",
+      "total": "135,732",
       "today": "246 stars today"
     },
     {
