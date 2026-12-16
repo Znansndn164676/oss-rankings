@@ -1,0 +1,15 @@
+{
+  "lastUpdate": "2026-12-16 20:29",
+  "summary": "榜单已更新 · 暂无明显变化",
+  "isFirst": false,
+  "newRepos": [],
+  "movers": [],
+  "errors": [],
+  "boardCounts": {
+    "total": 12,
+    "python": 12,
+    "java": 22,
+    "go": 22,
+    "rust": 12
+  }
+}
