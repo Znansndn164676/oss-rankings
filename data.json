@@ -1,15 +1,24 @@
 {
-  "lastUpdate": "2026-12-16 20:50",
-  "summary": "榜单已更新 · 暂无明显变化",
+  "lastUpdate": "2026-12-17 12:24",
+  "summary": "榜单已更新 · 1 个新项目上榜",
   "isFirst": false,
-  "newRepos": [],
+  "newRepos": [
+    {
+      "name": "NdoleStudio/httpsms",
+      "desc": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
+      "lang": "Go",
+      "total": "7,329",
+      "today": "11 stars today",
+      "board": "go"
+    }
+  ],
   "movers": [],
   "errors": [],
   "boardCounts": {
     "total": 12,
     "python": 12,
     "java": 22,
-    "go": 22,
+    "go": 23,
     "rust": 12,
     "android": 15
   }
