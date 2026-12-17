@@ -1,25 +1,154 @@
 {
-  "lastUpdate": "2026-12-17 12:24",
-  "summary": "榜单已更新 · 1 个新项目上榜",
+  "lastUpdate": "2026-12-18 01:52",
+  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
   "isFirst": false,
   "newRepos": [
     {
-      "name": "NdoleStudio/httpsms",
-      "desc": "Send and receive SMS messages using your Android phone programmatically via a simple HTTP API with end to end encryption supported.",
+      "name": "obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "total": "339,626",
+      "today": "576 stars today",
+      "board": "total"
+    },
+    {
+      "name": "FortoGraphy/prism-download-manager",
+      "desc": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "lang": "Rust",
+      "total": "5,344",
+      "today": "319 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "commaai/openpilot",
+      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "lang": "Python",
+      "total": "65,147",
+      "today": "264 stars today",
+      "board": "total"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "lang": "Python",
+      "total": "5,824",
+      "today": "242 stars today",
+      "board": "total"
+    },
+    {
+      "name": "storytold/pdfcraft",
+      "desc": "PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust",
+      "lang": "Rust",
+      "total": "23,759",
+      "today": "199 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "desc": "Open, Multi-modal Catalog for Data & AI",
+      "lang": "Java",
+      "total": "3,753",
+      "today": "109 stars today",
+      "board": "java"
+    },
+    {
+      "name": "AbdurazaaqMohammed/MP-Manager",
+      "desc": "Dual pane Android file manager with focus on APKs",
+      "lang": "Java",
+      "total": "999",
+      "today": "104 stars today",
+      "board": "java"
+    },
+    {
+      "name": "vxcontrol/pentagi",
+      "desc": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
       "lang": "Go",
-      "total": "7,329",
-      "today": "11 stars today",
+      "total": "36,415",
+      "today": "91 stars today",
       "board": "go"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "name": "yetone/magpie",
+      "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "lang": "Go",
+      "total": "49,867",
+      "today": "407 stars today",
+      "board": "go",
+      "up": 12
+    },
+    {
+      "name": "commaai/openpilot",
+      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "lang": "Python",
+      "total": "65,147",
+      "today": "264 stars today",
+      "board": "python",
+      "up": 7
+    },
+    {
+      "name": "gofiber/fiber",
+      "desc": "⚡️ Express inspired web framework written in Go",
+      "lang": "Go",
+      "total": "40,903",
+      "today": "388 stars today",
+      "board": "total",
+      "up": 6
+    },
+    {
+      "name": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "total": "350,592",
+      "today": "1,341 stars today",
+      "board": "total",
+      "up": 3
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "lang": "Go",
+      "total": "40,740",
+      "today": "366 stars today",
+      "board": "total",
+      "up": 3
+    },
+    {
+      "name": "hiero-ledger/hiero-consensus-node",
+      "desc": "Crypto, token, consensus, file, and smart contract services for a Hiero based network",
+      "lang": "Java",
+      "total": "409",
+      "today": "0 stars today",
+      "board": "java",
+      "up": 3
+    },
+    {
+      "name": "anthropics/knowledge-work-plugins",
+      "desc": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "lang": "Python",
+      "total": "38,368",
+      "today": "84 stars today",
+      "board": "python",
+      "up": 2
+    },
+    {
+      "name": "apache/superset",
+      "desc": "Apache Superset is a Data Visualization and Data Exploration Platform",
+      "lang": "Python",
+      "total": "76,000",
+      "today": "32 stars today",
+      "board": "python",
+      "up": 2
+    }
+  ],
   "errors": [],
   "boardCounts": {
-    "total": 12,
-    "python": 12,
-    "java": 22,
-    "go": 23,
-    "rust": 12,
+    "total": 11,
+    "python": 9,
+    "java": 20,
+    "go": 20,
+    "rust": 10,
     "android": 15
   }
 }
