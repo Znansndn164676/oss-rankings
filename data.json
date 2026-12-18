@@ -1,16 +1,154 @@
 {
-  "lastUpdate": "2026-12-18 11:42",
-  "summary": "榜单已更新 · 暂无明显变化",
+  "lastUpdate": "2026-12-19 01:37",
+  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
   "isFirst": false,
-  "newRepos": [],
-  "movers": [],
+  "newRepos": [
+    {
+      "name": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "lang": "TypeScript",
+      "total": "3,670",
+      "today": "768 stars today",
+      "board": "total"
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "lang": "Python",
+      "total": "15,236",
+      "today": "521 stars today",
+      "board": "python"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "lang": "Rust",
+      "total": "128,068",
+      "today": "429 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "anomalyco/opencode",
+      "desc": "The open source coding agent.",
+      "lang": "Rust",
+      "total": "234,159",
+      "today": "406 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "trycua/cua",
+      "desc": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "lang": "Rust",
+      "total": "36,323",
+      "today": "139 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "longbridge/nsh",
+      "desc": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "lang": "Rust",
+      "total": "5,074",
+      "today": "120 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "grapedjuice/ytm-rs",
+      "desc": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "lang": "Rust",
+      "total": "5,107",
+      "today": "114 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "desc": "Open, Multi-modal Catalog for Data & AI",
+      "lang": "Java",
+      "total": "3,866",
+      "today": "112 stars today",
+      "board": "total"
+    }
+  ],
+  "movers": [
+    {
+      "name": "unitycatalog/unitycatalog",
+      "desc": "Open, Multi-modal Catalog for Data & AI",
+      "lang": "Java",
+      "total": "3,866",
+      "today": "112 stars today",
+      "board": "java",
+      "up": 13
+    },
+    {
+      "name": "kedacore/keda",
+      "desc": "KEDA is a Kubernetes-based Event Driven Autoscaling component. It provides event driven scale for any container running in Kubernetes",
+      "lang": "Go",
+      "total": "10,787",
+      "today": "4 stars today",
+      "board": "go",
+      "up": 7
+    },
+    {
+      "name": "spring-projects/spring-boot",
+      "desc": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
+      "lang": "Java",
+      "total": "81,989",
+      "today": "39 stars today",
+      "board": "java",
+      "up": 4
+    },
+    {
+      "name": "traefik/traefik",
+      "desc": "The Cloud Native Application Proxy",
+      "lang": "Go",
+      "total": "66,015",
+      "today": "23 stars today",
+      "board": "go",
+      "up": 4
+    },
+    {
+      "name": "argoproj/argo-workflows",
+      "desc": "Workflow Engine for Kubernetes",
+      "lang": "Go",
+      "total": "17,169",
+      "today": "5 stars today",
+      "board": "go",
+      "up": 4
+    },
+    {
+      "name": "obra/superpowers",
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "lang": "Shell",
+      "total": "340,289",
+      "today": "715 stars today",
+      "board": "total",
+      "up": 3
+    },
+    {
+      "name": "AbdurazaaqMohammed/MP-Manager",
+      "desc": "Dual pane Android file manager with focus on APKs",
+      "lang": "Java",
+      "total": "1,009",
+      "today": "13 stars today",
+      "board": "java",
+      "up": 3
+    },
+    {
+      "name": "OpenAPITools/openapi-generator",
+      "desc": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
+      "lang": "Java",
+      "total": "26,918",
+      "today": "10 stars today",
+      "board": "java",
+      "up": 2
+    }
+  ],
   "errors": [],
   "boardCounts": {
-    "total": 11,
-    "python": 9,
-    "java": 20,
-    "go": 20,
-    "rust": 10,
+    "total": 13,
+    "python": 12,
+    "java": 19,
+    "go": 19,
+    "rust": 14,
     "android": 15
   }
 }
