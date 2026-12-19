@@ -1,16 +1,154 @@
 {
-  "lastUpdate": "2026-12-19 11:38",
-  "summary": "榜单已更新 · 暂无明显变化",
+  "lastUpdate": "2026-12-20 00:53",
+  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
   "isFirst": false,
-  "newRepos": [],
-  "movers": [],
+  "newRepos": [
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "lang": "Python",
+      "total": "15,551",
+      "today": "334 stars today",
+      "board": "total"
+    },
+    {
+      "name": "google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "lang": "Python",
+      "total": "2,617",
+      "today": "329 stars today",
+      "board": "total"
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "lang": "Python",
+      "total": "40,490",
+      "today": "241 stars today",
+      "board": "total"
+    },
+    {
+      "name": "FortoGraphy/prism-download-manager",
+      "desc": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "lang": "Rust",
+      "total": "5,830",
+      "today": "236 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "p-e-w/heretic",
+      "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "lang": "Python",
+      "total": "47,932",
+      "today": "218 stars today",
+      "board": "python"
+    },
+    {
+      "name": "immich-app/immich",
+      "desc": "High performance self-hosted photo and video management solution.",
+      "lang": "TypeScript",
+      "total": "122,113",
+      "today": "197 stars today",
+      "board": "total"
+    },
+    {
+      "name": "ahujasid/mcp-for-blender",
+      "desc": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "lang": "Python",
+      "total": "40,060",
+      "today": "197 stars today",
+      "board": "python"
+    },
+    {
+      "name": "JuliusBrussee/caveman",
+      "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "lang": "Go",
+      "total": "127,609",
+      "today": "193 stars today",
+      "board": "go"
+    }
+  ],
+  "movers": [
+    {
+      "name": "keycloak/keycloak",
+      "desc": "Open Source Identity and Access Management For Modern Applications and Services",
+      "lang": "Java",
+      "total": "38,456",
+      "today": "14 stars today",
+      "board": "java",
+      "up": 14
+    },
+    {
+      "name": "anomalyco/opencode",
+      "desc": "The open source coding agent.",
+      "lang": "Rust",
+      "total": "234,450",
+      "today": "337 stars today",
+      "board": "rust",
+      "up": 7
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "lang": "Python",
+      "total": "4,031",
+      "today": "305 stars today",
+      "board": "total",
+      "up": 5
+    },
+    {
+      "name": "yetone/magpie",
+      "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "lang": "Go",
+      "total": "50,444",
+      "today": "274 stars today",
+      "board": "go",
+      "up": 5
+    },
+    {
+      "name": "jeecgboot/JeecgBoot",
+      "desc": "一款免费开源的 AI 低代码平台，也是 AI 时代构建复杂业务系统的开源基座！权限、多租户、工作流、报表、大屏、AI 知识库等通用能力开箱即用，AI 只需生成业务差异部分。AI Skills 一句话生成完整系统——建表、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动。内置 AI 应用平台（聊天、知识库、流程编排、MCP），兼容主流大模型",
+      "lang": "Java",
+      "total": "48,839",
+      "today": "12 stars today",
+      "board": "java",
+      "up": 4
+    },
+    {
+      "name": "agentscope-ai/AgentTeams",
+      "desc": "An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.",
+      "lang": "Go",
+      "total": "6,370",
+      "today": "14 stars today",
+      "board": "go",
+      "up": 4
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "lang": "Rust",
+      "total": "10,937",
+      "today": "598 stars today",
+      "board": "total",
+      "up": 3
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "lang": "Python",
+      "total": "15,551",
+      "today": "334 stars today",
+      "board": "python",
+      "up": 3
+    }
+  ],
   "errors": [],
   "boardCounts": {
-    "total": 13,
-    "python": 12,
-    "java": 19,
-    "go": 19,
-    "rust": 14,
+    "total": 14,
+    "python": 14,
+    "java": 18,
+    "go": 22,
+    "rust": 9,
     "android": 15
   }
 }
