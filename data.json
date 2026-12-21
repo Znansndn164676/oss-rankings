@@ -1,154 +1,27 @@
 {
-  "lastUpdate": "2026-12-21 01:07",
-  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
+  "lastUpdate": "2026-12-21 11:42",
+  "summary": "榜单已更新 · 1 个项目排名上升",
   "isFirst": false,
-  "newRepos": [
+  "newRepos": [],
+  "movers": [
     {
       "name": "debpalash/VoiceStudio",
       "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "lang": "Python",
-      "total": "131,031",
-      "today": "656 stars today",
-      "board": "total"
-    },
-    {
-      "name": "openhackai/OpenHack",
-      "desc": "The #1 Open Source Pentest Harness",
-      "lang": "TypeScript",
-      "total": "2,613",
-      "today": "512 stars today",
-      "board": "total"
-    },
-    {
-      "name": "google-research/harness2",
-      "desc": "",
-      "lang": "Python",
-      "total": "30,701",
-      "today": "357 stars today",
-      "board": "total"
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "lang": "Python",
-      "total": "6,332",
-      "today": "256 stars today",
-      "board": "python"
-    },
-    {
-      "name": "SnailSploit/Claude-Red",
-      "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
-      "lang": "Python",
-      "total": "12,812",
-      "today": "191 stars today",
-      "board": "total"
-    },
-    {
-      "name": "1jehuang/jcode",
-      "desc": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "lang": "Rust",
-      "total": "22,938",
-      "today": "180 stars today",
-      "board": "total"
-    },
-    {
-      "name": "ollama/ollama",
-      "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "lang": "Go",
-      "total": "190,849",
-      "today": "147 stars today",
-      "board": "go"
-    },
-    {
-      "name": "opendataloader-project/opendataloader-pdf",
-      "desc": "PDF Parser for AI-ready data. Open-source.",
-      "lang": "Java",
-      "total": "30,692",
-      "today": "144 stars today",
-      "board": "java"
-    }
-  ],
-  "movers": [
-    {
-      "name": "HMCL-dev/HMCL",
-      "desc": "A Minecraft Launcher which is multi-functional, cross-platform and popular",
-      "lang": "Java",
-      "total": "11,263",
-      "today": "15 stars today",
-      "board": "java",
-      "up": 14
-    },
-    {
-      "name": "MHSanaei/3x-ui",
-      "desc": "Supporting multi-protocol multi-user(Vmess, Vless, Trojan, ShadowSocks, Wireguard, Hysteria, Tunnel, Mixed, HTTP, Tun, MTProto، AmneziaWG)",
-      "lang": "Go",
-      "total": "51,946",
-      "today": "68 stars today",
-      "board": "go",
-      "up": 13
-    },
-    {
-      "name": "meshery/meshery",
-      "desc": "Meshery, the cloud native manager",
-      "lang": "Go",
-      "total": "12,578",
-      "today": "20 stars today",
-      "board": "go",
-      "up": 8
-    },
-    {
-      "name": "tlaplus/tlaplus",
-      "desc": "TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.",
-      "lang": "Java",
-      "total": "3,472",
-      "today": "15 stars today",
-      "board": "java",
-      "up": 7
-    },
-    {
-      "name": "antirez/ds4",
-      "desc": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
-      "lang": "C",
-      "total": "24,987",
-      "today": "202 stars today",
+      "total": "131,718",
+      "today": "659 stars today",
       "board": "total",
-      "up": 3
-    },
-    {
-      "name": "HiveForensics-AI/knolo-core",
-      "desc": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-      "lang": "JavaScript",
-      "total": "679",
-      "today": "326 stars today",
-      "board": "total",
-      "up": 2
-    },
-    {
-      "name": "immich-app/immich",
-      "desc": "High performance self-hosted photo and video management solution.",
-      "lang": "TypeScript",
-      "total": "122,762",
-      "today": "684 stars today",
-      "board": "total",
-      "up": 1
-    },
-    {
-      "name": "ardia-browser/ardia",
-      "desc": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "lang": "Rust",
-      "total": "5,050",
-      "today": "177 stars today",
-      "board": "rust",
       "up": 1
     }
   ],
-  "errors": [],
+  "errors": [
+    "android: 403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=topic%3Aandroid+language%3Akotlin+stars%3A%3E3000&sort=stars&order=desc&per_page=15"
+  ],
   "boardCounts": {
-    "total": 14,
+    "total": 13,
     "python": 15,
     "java": 19,
     "go": 22,
-    "rust": 9,
-    "android": 15
+    "rust": 9
   }
 }
