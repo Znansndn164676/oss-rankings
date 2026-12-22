@@ -1,153 +1,97 @@
 {
-  "lastUpdate": "2026-12-22 04:59",
-  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
+  "lastUpdate": "2026-12-22 13:15",
+  "summary": "榜单已更新 · 1 个新项目上榜、8 个项目排名上升",
   "isFirst": false,
   "newRepos": [
     {
-      "name": "NVIDIA/NOCA",
-      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "name": "sickn33/agentic-awesome-skills",
+      "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "lang": "Python",
-      "total": "5,984",
-      "today": "3,053 stars today",
-      "board": "python"
-    },
-    {
-      "name": "p-e-w/heretic",
-      "desc": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "lang": "Python",
-      "total": "49,444",
-      "today": "912 stars today",
-      "board": "python"
-    },
-    {
-      "name": "NVIDIA/garak",
-      "desc": "the LLM vulnerability scanner",
-      "lang": "Python",
-      "total": "11,763",
-      "today": "647 stars today",
+      "total": "53,612",
+      "today": "753 stars today",
       "board": "total"
-    },
-    {
-      "name": "affaan-m/ECC",
-      "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "lang": "JavaScript",
-      "total": "326,229",
-      "today": "605 stars today",
-      "board": "total"
-    },
-    {
-      "name": "MengTo/Skills",
-      "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "lang": "HTML",
-      "total": "12,242",
-      "today": "550 stars today",
-      "board": "total"
-    },
-    {
-      "name": "deepseek-ai/3FS",
-      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "lang": "C++",
-      "total": "11,535",
-      "today": "482 stars today",
-      "board": "total"
-    },
-    {
-      "name": "RinDig/icm-architect",
-      "desc": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "lang": "Python",
-      "total": "14,490",
-      "today": "438 stars today",
-      "board": "python"
-    },
-    {
-      "name": "pbakaus/impeccable",
-      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "lang": "Rust",
-      "total": "129,232",
-      "today": "386 stars today",
-      "board": "rust"
     }
   ],
   "movers": [
     {
-      "name": "ollama/ollama",
-      "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+      "name": "mudler/LocalAI",
+      "desc": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
       "lang": "Go",
-      "total": "190,964",
-      "today": "114 stars today",
+      "total": "51,064",
+      "today": "46 stars today",
       "board": "go",
-      "up": 10
+      "up": 1
     },
     {
-      "name": "openhackai/OpenHack",
-      "desc": "The #1 Open Source Pentest Harness",
-      "lang": "TypeScript",
-      "total": "3,934",
-      "today": "1,189 stars today",
-      "board": "total",
-      "up": 9
+      "name": "prometheus/prometheus",
+      "desc": "The Prometheus monitoring system and time series database.",
+      "lang": "Go",
+      "total": "68,487",
+      "today": "21 stars today",
+      "board": "go",
+      "up": 1
     },
     {
-      "name": "debpalash/VoiceStudio",
-      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "lang": "Python",
-      "total": "132,960",
-      "today": "1,738 stars today",
-      "board": "total",
-      "up": 9
+      "name": "github/github-mcp-server",
+      "desc": "GitHub's official MCP Server",
+      "lang": "Go",
+      "total": "35,461",
+      "today": "23 stars today",
+      "board": "go",
+      "up": 1
     },
     {
-      "name": "HKUDS/Vibe-Trading",
-      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "lang": "Python",
-      "total": "41,615",
-      "today": "302 stars today",
-      "board": "python",
-      "up": 6
+      "name": "etcd-io/etcd",
+      "desc": "Distributed reliable key-value store for the most critical data of a distributed system",
+      "lang": "Go",
+      "total": "52,810",
+      "today": "17 stars today",
+      "board": "go",
+      "up": 1
     },
     {
-      "name": "fastrepl/anarlog",
-      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "lang": "Rust",
-      "total": "12,432",
-      "today": "791 stars today",
-      "board": "total",
-      "up": 5
+      "name": "getarcaneapp/arcane",
+      "desc": "Modern Docker Management, Designed for Everyone",
+      "lang": "Go",
+      "total": "11,202",
+      "today": "28 stars today",
+      "board": "go",
+      "up": 1
     },
     {
-      "name": "DayuanJiang/PecoFence",
-      "desc": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
-      "lang": "Rust",
-      "total": "1,781",
-      "today": "183 stars today",
-      "board": "rust",
-      "up": 3
+      "name": "JuliusBrussee/caveman",
+      "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "lang": "Go",
+      "total": "128,122",
+      "today": "234 stars today",
+      "board": "go",
+      "up": 1
     },
     {
-      "name": "Leonxlnx/cinetic",
-      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "lang": "TypeScript",
-      "total": "8,627",
-      "today": "1,919 stars today",
-      "board": "total",
-      "up": 2
+      "name": "syncthing/syncthing",
+      "desc": "Open Source Continuous File Synchronization",
+      "lang": "Go",
+      "total": "91,979",
+      "today": "51 stars today",
+      "board": "go",
+      "up": 1
     },
     {
-      "name": "opendataloader-project/opendataloader-pdf",
-      "desc": "PDF Parser for AI-ready data. Open-source.",
-      "lang": "Java",
-      "total": "30,740",
-      "today": "49 stars today",
-      "board": "java",
-      "up": 2
+      "name": "benbjohnson/litestream",
+      "desc": "Streaming replication for SQLite.",
+      "lang": "Go",
+      "total": "14,837",
+      "today": "7 stars today",
+      "board": "go",
+      "up": 1
     }
   ],
   "errors": [],
   "boardCounts": {
-    "total": 15,
-    "python": 16,
+    "total": 16,
+    "python": 17,
     "java": 18,
-    "go": 15,
+    "go": 14,
     "rust": 11,
     "android": 15
   }
