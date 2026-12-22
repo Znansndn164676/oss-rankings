@@ -1,98 +1,154 @@
 {
-  "lastUpdate": "2026-12-22 13:15",
-  "summary": "榜单已更新 · 1 个新项目上榜、8 个项目排名上升",
+  "lastUpdate": "2026-12-23 03:05",
+  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
   "isFirst": false,
   "newRepos": [
     {
-      "name": "sickn33/agentic-awesome-skills",
-      "desc": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "name": "NVIDIA/NOCA",
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "lang": "Python",
-      "total": "53,612",
-      "today": "753 stars today",
+      "total": "8,162",
+      "today": "2,494 stars today",
+      "board": "total"
+    },
+    {
+      "name": "Ray-lea/Argus",
+      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "lang": "Rust",
+      "total": "32,692",
+      "today": "1,877 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "ruvnet/RuView",
+      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "lang": "Rust",
+      "total": "109,540",
+      "today": "1,237 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "lang": "Go",
+      "total": "49,630",
+      "today": "1,064 stars today",
+      "board": "go"
+    },
+    {
+      "name": "google-research/harness2",
+      "desc": "",
+      "lang": "Python",
+      "total": "32,190",
+      "today": "516 stars today",
+      "board": "total"
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "lang": "Python",
+      "total": "7,481",
+      "today": "457 stars today",
+      "board": "total"
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "lang": "Python",
+      "total": "167,090",
+      "today": "415 stars today",
+      "board": "total"
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "lang": "Python",
+      "total": "100,519",
+      "today": "412 stars today",
       "board": "total"
     }
   ],
   "movers": [
     {
-      "name": "mudler/LocalAI",
-      "desc": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
-      "lang": "Go",
-      "total": "51,064",
-      "today": "46 stars today",
-      "board": "go",
+      "name": "NVIDIA/NOCA",
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "lang": "Python",
+      "total": "8,162",
+      "today": "2,494 stars today",
+      "board": "python",
+      "up": 12
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "lang": "C++",
+      "total": "12,051",
+      "today": "568 stars today",
+      "board": "total",
+      "up": 11
+    },
+    {
+      "name": "AbdurazaaqMohammed/MP-Manager",
+      "desc": "Dual pane Android file manager with focus on APKs",
+      "lang": "Java",
+      "total": "1,151",
+      "today": "52 stars today",
+      "board": "java",
+      "up": 6
+    },
+    {
+      "name": "MengTo/Skills",
+      "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "lang": "HTML",
+      "total": "13,038",
+      "today": "918 stars today",
+      "board": "total",
+      "up": 5
+    },
+    {
+      "name": "kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "lang": "Python",
+      "total": "7,481",
+      "today": "457 stars today",
+      "board": "python",
+      "up": 5
+    },
+    {
+      "name": "google-research/harness2",
+      "desc": "",
+      "lang": "Python",
+      "total": "32,190",
+      "today": "516 stars today",
+      "board": "python",
+      "up": 2
+    },
+    {
+      "name": "google/GNM",
+      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "lang": "Python",
+      "total": "8,059",
+      "today": "2,300 stars today",
+      "board": "total",
       "up": 1
     },
     {
-      "name": "prometheus/prometheus",
-      "desc": "The Prometheus monitoring system and time series database.",
-      "lang": "Go",
-      "total": "68,487",
-      "today": "21 stars today",
-      "board": "go",
-      "up": 1
-    },
-    {
-      "name": "github/github-mcp-server",
-      "desc": "GitHub's official MCP Server",
-      "lang": "Go",
-      "total": "35,461",
-      "today": "23 stars today",
-      "board": "go",
-      "up": 1
-    },
-    {
-      "name": "etcd-io/etcd",
-      "desc": "Distributed reliable key-value store for the most critical data of a distributed system",
-      "lang": "Go",
-      "total": "52,810",
-      "today": "17 stars today",
-      "board": "go",
-      "up": 1
-    },
-    {
-      "name": "getarcaneapp/arcane",
-      "desc": "Modern Docker Management, Designed for Everyone",
-      "lang": "Go",
-      "total": "11,202",
-      "today": "28 stars today",
-      "board": "go",
-      "up": 1
-    },
-    {
-      "name": "JuliusBrussee/caveman",
-      "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "lang": "Go",
-      "total": "128,122",
-      "today": "234 stars today",
-      "board": "go",
-      "up": 1
-    },
-    {
-      "name": "syncthing/syncthing",
-      "desc": "Open Source Continuous File Synchronization",
-      "lang": "Go",
-      "total": "91,979",
-      "today": "51 stars today",
-      "board": "go",
-      "up": 1
-    },
-    {
-      "name": "benbjohnson/litestream",
-      "desc": "Streaming replication for SQLite.",
-      "lang": "Go",
-      "total": "14,837",
-      "today": "7 stars today",
-      "board": "go",
+      "name": "HKUDS/Vibe-Trading",
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "lang": "Python",
+      "total": "42,305",
+      "today": "829 stars today",
+      "board": "total",
       "up": 1
     }
   ],
   "errors": [],
   "boardCounts": {
-    "total": 16,
-    "python": 17,
+    "total": 20,
+    "python": 18,
     "java": 18,
-    "go": 14,
-    "rust": 11,
+    "go": 17,
+    "rust": 17,
     "android": 15
   }
 }
