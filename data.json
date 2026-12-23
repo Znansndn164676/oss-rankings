@@ -1,143 +1,32 @@
 {
-  "lastUpdate": "2026-12-23 03:05",
-  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
+  "lastUpdate": "2026-12-23 12:32",
+  "summary": "榜单已更新 · 2 个新项目上榜、1 个项目排名上升",
   "isFirst": false,
   "newRepos": [
     {
-      "name": "NVIDIA/NOCA",
-      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "name": "debpalash/VoiceStudio",
+      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "lang": "Python",
-      "total": "8,162",
-      "today": "2,494 stars today",
-      "board": "total"
+      "total": "134,254",
+      "today": "1,362 stars today",
+      "board": "python"
     },
     {
-      "name": "Ray-lea/Argus",
-      "desc": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "lang": "Rust",
-      "total": "32,692",
-      "today": "1,877 stars today",
-      "board": "rust"
-    },
-    {
-      "name": "ruvnet/RuView",
-      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "lang": "Rust",
-      "total": "109,540",
-      "today": "1,237 stars today",
-      "board": "rust"
-    },
-    {
-      "name": "BaaRai/ARTEX",
-      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
-      "lang": "Go",
-      "total": "49,630",
-      "today": "1,064 stars today",
-      "board": "go"
-    },
-    {
-      "name": "google-research/harness2",
-      "desc": "",
+      "name": "sickn33/agentic-awesome-skills",
+      "desc": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "lang": "Python",
-      "total": "32,190",
-      "today": "516 stars today",
-      "board": "total"
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "lang": "Python",
-      "total": "7,481",
-      "today": "457 stars today",
-      "board": "total"
-    },
-    {
-      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "lang": "Python",
-      "total": "167,090",
-      "today": "415 stars today",
-      "board": "total"
-    },
-    {
-      "name": "hacksider/Deep-Live-Cam",
-      "desc": "real time face swap and one-click video deepfake with only a single image",
-      "lang": "Python",
-      "total": "100,519",
-      "today": "412 stars today",
+      "total": "54,283",
+      "today": "828 stars today",
       "board": "total"
     }
   ],
   "movers": [
     {
-      "name": "NVIDIA/NOCA",
-      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "name": "google/skills",
+      "desc": "Agent Skills for Google products and technologies",
       "lang": "Python",
-      "total": "8,162",
-      "today": "2,494 stars today",
-      "board": "python",
-      "up": 12
-    },
-    {
-      "name": "deepseek-ai/3FS",
-      "desc": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "lang": "C++",
-      "total": "12,051",
-      "today": "568 stars today",
-      "board": "total",
-      "up": 11
-    },
-    {
-      "name": "AbdurazaaqMohammed/MP-Manager",
-      "desc": "Dual pane Android file manager with focus on APKs",
-      "lang": "Java",
-      "total": "1,151",
-      "today": "52 stars today",
-      "board": "java",
-      "up": 6
-    },
-    {
-      "name": "MengTo/Skills",
-      "desc": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "lang": "HTML",
-      "total": "13,038",
-      "today": "918 stars today",
-      "board": "total",
-      "up": 5
-    },
-    {
-      "name": "kalil0321/reverse-api-engineer",
-      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "lang": "Python",
-      "total": "7,481",
-      "today": "457 stars today",
-      "board": "python",
-      "up": 5
-    },
-    {
-      "name": "google-research/harness2",
-      "desc": "",
-      "lang": "Python",
-      "total": "32,190",
-      "today": "516 stars today",
-      "board": "python",
-      "up": 2
-    },
-    {
-      "name": "google/GNM",
-      "desc": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "lang": "Python",
-      "total": "8,059",
-      "today": "2,300 stars today",
-      "board": "total",
-      "up": 1
-    },
-    {
-      "name": "HKUDS/Vibe-Trading",
-      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "lang": "Python",
-      "total": "42,305",
-      "today": "829 stars today",
+      "total": "26,795",
+      "today": "117 stars today",
       "board": "total",
       "up": 1
     }
@@ -145,7 +34,7 @@
   "errors": [],
   "boardCounts": {
     "total": 20,
-    "python": 18,
+    "python": 19,
     "java": 18,
     "go": 17,
     "rust": 17,
