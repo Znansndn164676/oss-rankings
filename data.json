@@ -1,145 +1,154 @@
 {
-  "lastUpdate": "2026-12-24 12:39",
-  "summary": "榜单已更新 · 8 个新项目上榜、7 个项目排名上升",
+  "lastUpdate": "2026-12-25 02:37",
+  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
   "isFirst": false,
   "newRepos": [
     {
-      "name": "kalil0321/reverse-api-engineer",
-      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "lang": "Python",
-      "total": "8,835",
-      "today": "851 stars today",
-      "board": "total"
-    },
-    {
-      "name": "ruvnet/RuView",
-      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "lang": "Rust",
-      "total": "110,153",
-      "today": "649 stars today",
-      "board": "total"
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "desc": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "lang": "Python",
-      "total": "54,738",
-      "today": "546 stars today",
-      "board": "python"
-    },
-    {
-      "name": "rustdesk/rustdesk",
-      "desc": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
-      "lang": "Rust",
-      "total": "137,275",
-      "today": "274 stars today",
-      "board": "rust"
-    },
-    {
-      "name": "hugohe3/ppt-master",
-      "desc": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He",
-      "lang": "Python",
-      "total": "86,576",
-      "today": "254 stars today",
-      "board": "python"
-    },
-    {
-      "name": "mrdoob/three.js",
-      "desc": "JavaScript 3D Library.",
-      "lang": "JavaScript",
-      "total": "122,370",
-      "today": "150 stars today",
-      "board": "total"
-    },
-    {
-      "name": "nautechsystems/nautilus_trader",
-      "desc": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
-      "lang": "Rust",
-      "total": "32,717",
-      "today": "142 stars today",
-      "board": "rust"
-    },
-    {
-      "name": "n8n-io/n8n",
-      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "name": "stablyai/orca",
+      "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "lang": "TypeScript",
-      "total": "215,209",
-      "today": "139 stars today",
+      "total": "210,425",
+      "today": "3,015 stars today",
+      "board": "total"
+    },
+    {
+      "name": "pingdotgg/t3code",
+      "desc": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "lang": "TypeScript",
+      "total": "110,716",
+      "today": "1,050 stars today",
+      "board": "total"
+    },
+    {
+      "name": "google-gemini/demolab",
+      "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "lang": "JavaScript",
+      "total": "9,230",
+      "today": "550 stars today",
+      "board": "total"
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "desc": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "lang": "Python",
+      "total": "43,359",
+      "today": "485 stars today",
+      "board": "python"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "lang": "Rust",
+      "total": "130,531",
+      "today": "456 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "hacksider/Deep-Live-Cam",
+      "desc": "real time face swap and one-click video deepfake with only a single image",
+      "lang": "Python",
+      "total": "101,775",
+      "today": "447 stars today",
+      "board": "total"
+    },
+    {
+      "name": "anthropics/sandbox-runtime",
+      "desc": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+      "lang": "TypeScript",
+      "total": "8,279",
+      "today": "429 stars today",
+      "board": "total"
+    },
+    {
+      "name": "anthropics/skills",
+      "desc": "Public repository for Agent Skills",
+      "lang": "Python",
+      "total": "211,741",
+      "today": "417 stars today",
       "board": "total"
     }
   ],
   "movers": [
     {
-      "name": "keycloak/keycloak",
-      "desc": "Open Source Identity and Access Management For Modern Applications and Services",
-      "lang": "Java",
-      "total": "38,642",
-      "today": "23 stars today",
-      "board": "java",
-      "up": 9
+      "name": "google/skills",
+      "desc": "Agent Skills for Google products and technologies",
+      "lang": "Python",
+      "total": "27,345",
+      "today": "265 stars today",
+      "board": "python",
+      "up": 15
     },
     {
-      "name": "ardia-browser/ardia",
-      "desc": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
-      "lang": "Rust",
-      "total": "5,838",
-      "today": "246 stars today",
-      "board": "rust",
-      "up": 7
+      "name": "NVIDIA/NOCA",
+      "desc": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "lang": "Python",
+      "total": "12,069",
+      "today": "1,654 stars today",
+      "board": "total",
+      "up": 14
+    },
+    {
+      "name": "earendil-works/pi",
+      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "lang": "TypeScript",
+      "total": "129,320",
+      "today": "424 stars today",
+      "board": "total",
+      "up": 14
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "lang": "Python",
-      "total": "168,763",
-      "today": "1,249 stars today",
-      "board": "python",
-      "up": 3
+      "total": "169,694",
+      "today": "1,267 stars today",
+      "board": "total",
+      "up": 13
     },
     {
-      "name": "oven-sh/bun",
-      "desc": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
-      "lang": "Rust",
-      "total": "97,491",
-      "today": "54 stars today",
-      "board": "rust",
-      "up": 3
+      "name": "alibaba/open-code-review",
+      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "lang": "Go",
+      "total": "60,762",
+      "today": "440 stars today",
+      "board": "total",
+      "up": 11
     },
     {
-      "name": "apache/kafka",
-      "desc": "Apache Kafka - A distributed event streaming platform",
+      "name": "apache/doris",
+      "desc": "Apache Doris is a real-time analytics and hybrid search database for AI agents.",
       "lang": "Java",
-      "total": "34,482",
-      "today": "17 stars today",
+      "total": "16,346",
+      "today": "7 stars today",
       "board": "java",
-      "up": 2
+      "up": 11
     },
     {
-      "name": "ruvnet/RuView",
-      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
-      "lang": "Rust",
-      "total": "110,153",
-      "today": "649 stars today",
-      "board": "rust",
-      "up": 2
+      "name": "kalil0321/reverse-api-engineer",
+      "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "lang": "Python",
+      "total": "9,704",
+      "today": "851 stars today",
+      "board": "total",
+      "up": 10
     },
     {
-      "name": "ashishps1/awesome-system-design-resources",
-      "desc": "Learn System Design concepts and prepare for interviews using free resources.",
+      "name": "apache/hertzbeat",
+      "desc": "An AI-powered next-generation open source real-time observability system.",
       "lang": "Java",
-      "total": "44,071",
-      "today": "20 stars today",
+      "total": "7,581",
+      "today": "19 stars today",
       "board": "java",
-      "up": 1
+      "up": 9
     }
   ],
   "errors": [],
   "boardCounts": {
-    "total": 23,
-    "python": 23,
-    "java": 20,
-    "go": 25,
-    "rust": 21,
+    "total": 18,
+    "python": 18,
+    "java": 16,
+    "go": 17,
+    "rust": 15,
     "android": 15
   }
 }
