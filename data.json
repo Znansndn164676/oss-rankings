@@ -1,154 +1,62 @@
 {
-  "lastUpdate": "2026-12-26 02:37",
-  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
+  "lastUpdate": "2026-12-26 12:18",
+  "summary": "榜单已更新 · 1 个新项目上榜、4 个项目排名上升",
   "isFirst": false,
   "newRepos": [
     {
-      "name": "ccch1mneyyy/dsh-Go",
-      "desc": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "lang": "Dart",
-      "total": "77,349",
-      "today": "2,386 stars today",
-      "board": "total"
-    },
-    {
-      "name": "future-agi/future-agi",
-      "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+      "name": "Thysrael/Horizon",
+      "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "lang": "Python",
-      "total": "5,732",
-      "today": "1,236 stars today",
-      "board": "python"
-    },
-    {
-      "name": "armanlife/arman-vpn-client",
-      "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
-      "lang": "Go",
-      "total": "2,368",
-      "today": "396 stars today",
+      "total": "18,337",
+      "today": "950 stars today",
       "board": "total"
-    },
-    {
-      "name": "pydantic/pydantic",
-      "desc": "Data validation using Python type hints",
-      "lang": "Python",
-      "total": "30,450",
-      "today": "367 stars today",
-      "board": "python"
-    },
-    {
-      "name": "yetone/magpie",
-      "desc": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "lang": "Go",
-      "total": "52,259",
-      "today": "350 stars today",
-      "board": "go"
-    },
-    {
-      "name": "thesysdev/openui",
-      "desc": "The Open Standard for Generative UI",
-      "lang": "TypeScript",
-      "total": "25,792",
-      "today": "301 stars today",
-      "board": "total"
-    },
-    {
-      "name": "Gamer92000/echo-dot-assist",
-      "desc": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "lang": "C",
-      "total": "3,652",
-      "today": "293 stars today",
-      "board": "total"
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "desc": "The agent that grows with you",
-      "lang": "Python",
-      "total": "276,176",
-      "today": "272 stars today",
-      "board": "python"
     }
   ],
   "movers": [
     {
-      "name": "farion1231/cc-switch",
-      "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "name": "jazzenchen/agent-hud-open",
+      "desc": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
       "lang": "Rust",
-      "total": "164,040",
-      "today": "300 stars today",
+      "total": "1,974",
+      "today": "100 stars today",
       "board": "rust",
-      "up": 8
+      "up": 1
     },
     {
-      "name": "alibaba/open-code-review",
-      "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "lang": "Go",
-      "total": "61,189",
-      "today": "455 stars today",
-      "board": "total",
-      "up": 7
-    },
-    {
-      "name": "pydantic/monty",
-      "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "name": "SenseiIssei/Caruspex",
+      "desc": "Free, open source car diagnostics for every brand: OBD-II, every control unit over UDS, BMW ENET, DoIP, KKL, EV battery health. Works with ELM327 (USB, Bluetooth, Wi-Fi), OBDLink, J2534 and SocketCAN. 18 languages. Windows, Linux, macOS, Android; iPhone in beta.",
       "lang": "Rust",
-      "total": "10,136",
-      "today": "281 stars today",
-      "board": "total",
-      "up": 7
-    },
-    {
-      "name": "apache/kafka",
-      "desc": "Apache Kafka - A distributed event streaming platform",
-      "lang": "Java",
-      "total": "34,540",
-      "today": "10 stars today",
-      "board": "java",
-      "up": 7
-    },
-    {
-      "name": "mitmproxy/mitmproxy",
-      "desc": "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.",
-      "lang": "Python",
-      "total": "48,066",
-      "today": "45 stars today",
-      "board": "python",
-      "up": 4
-    },
-    {
-      "name": "ZSeven-W/op-studio",
-      "desc": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
-      "lang": "Rust",
-      "total": "8,051",
-      "today": "56 stars today",
+      "total": "387",
+      "today": "43 stars today",
       "board": "rust",
-      "up": 4
+      "up": 1
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "lang": "Rust",
+      "total": "707",
+      "today": "44 stars today",
+      "board": "rust",
+      "up": 1
     },
     {
       "name": "dmtrKovalenko/fframes",
       "desc": "programmatic video rendering framework that is actually fast",
       "lang": "Rust",
-      "total": "7,793",
-      "today": "102 stars today",
+      "total": "7,818",
+      "today": "87 stars today",
       "board": "rust",
-      "up": 3
-    },
-    {
-      "name": "BerriAI/litellm",
-      "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "lang": "Python",
-      "total": "65,999",
-      "today": "267 stars today",
-      "board": "python",
-      "up": 2
+      "up": 1
     }
   ],
   "errors": [],
   "boardCounts": {
-    "total": 14,
-    "python": 17,
+    "total": 15,
+    "python": 18,
     "java": 18,
     "go": 17,
-    "rust": 11,
+    "rust": 10,
     "android": 15
   }
 }
