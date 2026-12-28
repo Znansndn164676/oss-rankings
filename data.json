@@ -1,24 +1,153 @@
 {
-  "lastUpdate": "2026-12-28 12:25",
-  "summary": "榜单已更新 · 1 个新项目上榜",
+  "lastUpdate": "2026-12-29 06:16",
+  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
   "isFirst": false,
   "newRepos": [
     {
-      "name": "agegr/pi-web",
-      "desc": "Web UI for the pi coding agent",
-      "lang": "TypeScript",
-      "total": "9,603",
-      "today": "200 stars today",
+      "name": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "total": "27,993",
+      "today": "1,547 stars today",
       "board": "total"
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "lang": "Go",
+      "total": "56,324",
+      "today": "1,374 stars today",
+      "board": "go"
+    },
+    {
+      "name": "thisnick/agent-wechat",
+      "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "lang": "Rust",
+      "total": "3,413",
+      "today": "873 stars today",
+      "board": "total"
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "lang": "Python",
+      "total": "45,238",
+      "today": "298 stars today",
+      "board": "python"
+    },
+    {
+      "name": "Jakeschincariol/youtube-agent-skill",
+      "desc": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+      "lang": "Python",
+      "total": "12,266",
+      "today": "264 stars today",
+      "board": "python"
+    },
+    {
+      "name": "SimplifyJobs/Summer2027-Internships",
+      "desc": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+      "lang": "Python",
+      "total": "48,899",
+      "today": "114 stars today",
+      "board": "python"
+    },
+    {
+      "name": "crmne/zapfast",
+      "desc": "ZapFast: a fast, native WhatsApp client in Rust and egui",
+      "lang": "Rust",
+      "total": "6,793",
+      "today": "107 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "apache/hertzbeat",
+      "desc": "An AI-powered next-generation open source real-time observability system.",
+      "lang": "Java",
+      "total": "7,686",
+      "today": "63 stars today",
+      "board": "java"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "name": "margbug01/OpenBar",
+      "desc": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
+      "lang": "Go",
+      "total": "1,173",
+      "today": "85 stars today",
+      "board": "go",
+      "up": 9
+    },
+    {
+      "name": "NVIDIA/warp",
+      "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "lang": "Python",
+      "total": "8,645",
+      "today": "680 stars today",
+      "board": "total",
+      "up": 8
+    },
+    {
+      "name": "danielmiessler/Fabric",
+      "desc": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
+      "lang": "Go",
+      "total": "45,038",
+      "today": "14 stars today",
+      "board": "go",
+      "up": 8
+    },
+    {
+      "name": "lusor-ai/lusor",
+      "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "lang": "TypeScript",
+      "total": "2,533",
+      "today": "922 stars today",
+      "board": "total",
+      "up": 6
+    },
+    {
+      "name": "goldmansachs/gs-quant",
+      "desc": "Python toolkit for quantitative finance",
+      "lang": "Python",
+      "total": "15,229",
+      "today": "51 stars today",
+      "board": "python",
+      "up": 5
+    },
+    {
+      "name": "flectar/mail",
+      "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "lang": "Rust",
+      "total": "5,819",
+      "today": "135 stars today",
+      "board": "rust",
+      "up": 4
+    },
+    {
+      "name": "DerpcatMusic/KONTRA",
+      "desc": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
+      "lang": "Rust",
+      "total": "284",
+      "today": "43 stars today",
+      "board": "rust",
+      "up": 3
+    },
+    {
+      "name": "yushui2022/Moltskin-Browser",
+      "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "lang": "Python",
+      "total": "1,645",
+      "today": "532 stars today",
+      "board": "python",
+      "up": 2
+    }
+  ],
   "errors": [],
   "boardCounts": {
-    "total": 13,
-    "python": 17,
-    "java": 22,
-    "go": 20,
+    "total": 11,
+    "python": 14,
+    "java": 21,
+    "go": 16,
     "rust": 9,
     "android": 15
   }
