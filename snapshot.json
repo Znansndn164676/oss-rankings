@@ -4,85 +4,92 @@
       "name": "Thysrael/Horizon",
       "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "lang": "Python",
-      "total": "20,735",
-      "today": "1,578 stars today"
+      "total": "21,447",
+      "today": "1,579 stars today"
     },
     {
       "name": "0x0funky/agent-sprite-forge",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "lang": "Python",
-      "total": "8,777",
+      "total": "9,364",
       "today": "770 stars today"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "lang": "Python",
-      "total": "126,325",
-      "today": "1,925 stars today"
+      "total": "127,185",
+      "today": "1,913 stars today"
     },
     {
       "name": "sergebulaev/linkedin-skills",
       "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "lang": "Python",
-      "total": "7,845",
-      "today": "679 stars today"
+      "total": "8,216",
+      "today": "675 stars today"
     },
     {
       "name": "google/or-tools",
       "desc": "Google's Operations Research tools:",
       "lang": "C++",
-      "total": "15,831",
-      "today": "645 stars today"
+      "total": "16,082",
+      "today": "649 stars today"
     },
     {
       "name": "opendatalab/MinerU",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "lang": "Python",
-      "total": "86,988",
-      "today": "962 stars today"
+      "total": "87,431",
+      "today": "963 stars today"
     },
     {
       "name": "google-gemini/demolab",
       "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "lang": "JavaScript",
-      "total": "11,175",
-      "today": "505 stars today"
+      "total": "11,420",
+      "today": "504 stars today"
     },
     {
       "name": "openai/whisper",
       "desc": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "lang": "Python",
-      "total": "116,125",
-      "today": "249 stars today"
+      "total": "116,440",
+      "today": "204 stars today"
     },
     {
       "name": "yushui2022/Moltskin-Browser",
       "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "lang": "Python",
-      "total": "1,006",
+      "total": "1,320",
       "today": "227 stars today"
     },
     {
       "name": "HeyPuter/everything",
       "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "lang": "JavaScript",
-      "total": "13,865",
-      "today": "1,465 stars today"
+      "total": "14,961",
+      "today": "1,529 stars today"
+    },
+    {
+      "name": "agegr/pi-web",
+      "desc": "Web UI for the pi coding agent",
+      "lang": "TypeScript",
+      "total": "9,603",
+      "today": "200 stars today"
     },
     {
       "name": "lusor-ai/lusor",
       "desc": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "lang": "TypeScript",
-      "total": "1,539",
-      "today": "46 stars today"
+      "total": "1,922",
+      "today": "58 stars today"
     },
     {
       "name": "NVIDIA/warp",
       "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "lang": "Python",
-      "total": "7,940",
-      "today": "208 stars today"
+      "total": "8,184",
+      "today": "230 stars today"
     }
   ],
   "python": [
@@ -90,120 +97,120 @@
       "name": "Thysrael/Horizon",
       "desc": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "lang": "Python",
-      "total": "20,735",
-      "today": "1,578 stars today"
+      "total": "21,448",
+      "today": "1,579 stars today"
     },
     {
       "name": "0x0funky/agent-sprite-forge",
       "desc": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "lang": "Python",
-      "total": "8,777",
+      "total": "9,365",
       "today": "770 stars today"
     },
     {
       "name": "Panniantong/Agent-Reach",
       "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "lang": "Python",
-      "total": "126,326",
-      "today": "1,925 stars today"
+      "total": "127,185",
+      "today": "1,913 stars today"
     },
     {
       "name": "sergebulaev/linkedin-skills",
       "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "lang": "Python",
-      "total": "7,845",
-      "today": "679 stars today"
+      "total": "8,218",
+      "today": "675 stars today"
     },
     {
       "name": "opendatalab/MinerU",
       "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "lang": "Python",
-      "total": "86,988",
-      "today": "962 stars today"
+      "total": "87,431",
+      "today": "963 stars today"
     },
     {
       "name": "openai/whisper",
       "desc": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "lang": "Python",
-      "total": "116,125",
-      "today": "249 stars today"
+      "total": "116,440",
+      "today": "204 stars today"
     },
     {
       "name": "yushui2022/Moltskin-Browser",
       "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
       "lang": "Python",
-      "total": "1,006",
+      "total": "1,320",
       "today": "227 stars today"
     },
     {
       "name": "NVIDIA/warp",
       "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "lang": "Python",
-      "total": "7,940",
-      "today": "208 stars today"
+      "total": "8,184",
+      "today": "230 stars today"
     },
     {
       "name": "future-agi/future-agi",
       "desc": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "lang": "Python",
-      "total": "6,982",
-      "today": "674 stars today"
+      "total": "7,057",
+      "today": "628 stars today"
     },
     {
       "name": "microsoft/graphrag",
       "desc": "A modular graph-based Retrieval-Augmented Generation (RAG) system",
       "lang": "Python",
-      "total": "37,529",
+      "total": "37,545",
       "today": "69 stars today"
     },
     {
       "name": "kalil0321/reverse-api-engineer",
       "desc": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "lang": "Python",
-      "total": "13,731",
-      "today": "1,396 stars today"
+      "total": "14,072",
+      "today": "1,242 stars today"
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "lang": "Python",
-      "total": "173,717",
-      "today": "1,274 stars today"
+      "total": "173,974",
+      "today": "1,120 stars today"
     },
     {
       "name": "microsoft/agent-lightning",
       "desc": "The absolute trainer to light up AI agents.",
       "lang": "Python",
-      "total": "19,346",
-      "today": "78 stars today"
+      "total": "19,355",
+      "today": "68 stars today"
     },
     {
       "name": "fastapi/fastapi",
       "desc": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "lang": "Python",
-      "total": "105,792",
-      "today": "80 stars today"
+      "total": "105,811",
+      "today": "65 stars today"
     },
     {
       "name": "goldmansachs/gs-quant",
       "desc": "Python toolkit for quantitative finance",
       "lang": "Python",
-      "total": "15,174",
-      "today": "163 stars today"
+      "total": "15,200",
+      "today": "156 stars today"
     },
     {
       "name": "DenisSergeevitch/ex-ussr-kinship-research",
       "desc": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
       "lang": "Python",
-      "total": "3,592",
-      "today": "70 stars today"
+      "total": "3,644",
+      "today": "88 stars today"
     },
     {
       "name": "deepspeedai/DeepSpeed",
       "desc": "DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.",
       "lang": "Python",
-      "total": "43,518",
-      "today": "6 stars today"
+      "total": "43,524",
+      "today": "10 stars today"
     }
   ],
   "java": [
@@ -211,7 +218,7 @@
       "name": "apache/pulsar",
       "desc": "Apache Pulsar - distributed pub-sub messaging system",
       "lang": "Java",
-      "total": "15,420",
+      "total": "15,424",
       "today": "5 stars today"
     },
     {
@@ -219,63 +226,63 @@
       "desc": "",
       "lang": "Java",
       "total": "1,447",
-      "today": "11 stars today"
+      "today": "12 stars today"
     },
     {
       "name": "MorpheApp/morphe-patches",
       "desc": "Morphe Patches",
       "lang": "Java",
-      "total": "5,902",
-      "today": "34 stars today"
+      "total": "5,915",
+      "today": "35 stars today"
     },
     {
       "name": "jenkinsci/jenkins",
       "desc": "Jenkins automation server",
       "lang": "Java",
-      "total": "26,867",
-      "today": "1 star today"
+      "total": "26,871",
+      "today": "2 stars today"
     },
     {
       "name": "languagetool-org/languagetool",
       "desc": "Style and Grammar Checker for 25+ Languages",
       "lang": "Java",
-      "total": "15,418",
-      "today": "8 stars today"
+      "total": "15,419",
+      "today": "6 stars today"
     },
     {
       "name": "FCL-Team/FoldCraftLauncher",
       "desc": "Fold Craft Launcher, an Android Minecraft : Java Edition launcher.",
       "lang": "Java",
-      "total": "5,459",
-      "today": "12 stars today"
+      "total": "5,462",
+      "today": "10 stars today"
     },
     {
       "name": "AndroidIDEOfficial/AndroidIDE",
       "desc": "AndroidIDE is an IDE for Android to develop full featured Android apps.",
       "lang": "Java",
-      "total": "3,620",
-      "today": "8 stars today"
+      "total": "3,622",
+      "today": "9 stars today"
     },
     {
       "name": "microsoft/typespec",
       "desc": "",
       "lang": "Java",
       "total": "5,993",
-      "today": "2 stars today"
+      "today": "1 star today"
     },
     {
       "name": "apache/skywalking",
       "desc": "APM, Application Performance Monitoring System",
       "lang": "Java",
-      "total": "25,053",
+      "total": "25,054",
       "today": "1 star today"
     },
     {
       "name": "crimera/piko",
       "desc": "morphe patches for twitter and instagram",
       "lang": "Java",
-      "total": "6,476",
-      "today": "51 stars today"
+      "total": "6,487",
+      "today": "53 stars today"
     },
     {
       "name": "apache/shenyu",
@@ -288,35 +295,35 @@
       "name": "apache/seatunnel",
       "desc": "SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",
       "lang": "Java",
-      "total": "9,913",
+      "total": "9,915",
       "today": "6 stars today"
     },
     {
       "name": "libgdx/libgdx",
       "desc": "Desktop/Android/HTML5/iOS Java game development framework",
       "lang": "Java",
-      "total": "25,693",
-      "today": "15 stars today"
+      "total": "25,694",
+      "today": "13 stars today"
     },
     {
       "name": "spring-projects/spring-boot",
       "desc": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss.",
       "lang": "Java",
-      "total": "82,151",
-      "today": "43 stars today"
+      "total": "82,157",
+      "today": "41 stars today"
     },
     {
       "name": "ghorbelhamdi/buddy-android",
       "desc": "Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigravity CLI) or Grok use your phone for you: read the screen, tap, type. On your own plan or a model on the phone. Open source, no root, no PC.",
       "lang": "Java",
-      "total": "750",
-      "today": "36 stars today"
+      "total": "761",
+      "today": "37 stars today"
     },
     {
       "name": "apache/paimon",
       "desc": "Apache Paimon is a lake format that enables building a Realtime Lakehouse Architecture with Flink and Spark for both streaming and batch operations.",
       "lang": "Java",
-      "total": "3,479",
+      "total": "3,480",
       "today": "1 star today"
     },
     {
@@ -337,28 +344,28 @@
       "name": "ReChronoRain/HyperCeiler",
       "desc": "HyperOS enhancement module - Make HyperOS Great Again!",
       "lang": "Java",
-      "total": "6,053",
-      "today": "12 stars today"
+      "total": "6,058",
+      "today": "9 stars today"
     },
     {
       "name": "spring-projects/spring-framework",
       "desc": "Spring Framework",
       "lang": "Java",
-      "total": "60,394",
-      "today": "6 stars today"
+      "total": "60,396",
+      "today": "7 stars today"
     },
     {
       "name": "adityatandon15/Low-Level-Design-Course",
       "desc": "All Code of LLD Playlist",
       "lang": "Java",
-      "total": "1,544",
-      "today": "2 stars today"
+      "total": "1,545",
+      "today": "1 star today"
     },
     {
       "name": "OpenAPITools/openapi-generator",
       "desc": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
       "lang": "Java",
-      "total": "26,944",
+      "total": "26,948",
       "today": "9 stars today"
     }
   ],
@@ -367,140 +374,140 @@
       "name": "alibaba/open-code-review",
       "desc": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "lang": "Go",
-      "total": "62,122",
-      "today": "624 stars today"
+      "total": "62,162",
+      "today": "534 stars today"
     },
     {
       "name": "gin-gonic/gin",
       "desc": "Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.",
       "lang": "Go",
-      "total": "89,860",
-      "today": "22 stars today"
+      "total": "89,869",
+      "today": "20 stars today"
     },
     {
       "name": "armanlife/arman-vpn-client",
       "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "lang": "Go",
-      "total": "2,921",
-      "today": "163 stars today"
+      "total": "2,955",
+      "today": "172 stars today"
     },
     {
       "name": "junegunn/fzf",
       "desc": "🌸 A command-line fuzzy finder",
       "lang": "Go",
-      "total": "85,060",
+      "total": "85,075",
       "today": "28 stars today"
     },
     {
       "name": "rancher/rancher",
       "desc": "Complete container management platform",
       "lang": "Go",
-      "total": "26,499",
+      "total": "26,504",
       "today": "8 stars today"
     },
     {
       "name": "netbirdio/netbird",
       "desc": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "lang": "Go",
-      "total": "32,243",
-      "today": "104 stars today"
+      "total": "32,264",
+      "today": "111 stars today"
     },
     {
       "name": "Gentleman-Programming/gentle-ai",
       "desc": "Gentle-AI configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Choose persistent memory, Organic-Driven Development, curated skills, MCP servers, personas, and optional bounded review. Open source, no agent lock-in.",
       "lang": "Go",
-      "total": "10,119",
-      "today": "9 stars today"
+      "total": "10,129",
+      "today": "5 stars today"
     },
     {
       "name": "helm/helm",
       "desc": "The Kubernetes Package Manager",
       "lang": "Go",
-      "total": "30,835",
+      "total": "30,838",
       "today": "10 stars today"
     },
     {
       "name": "prometheus/prometheus",
       "desc": "The Prometheus monitoring system and time series database.",
       "lang": "Go",
-      "total": "68,479",
-      "today": "27 stars today"
+      "total": "68,484",
+      "today": "28 stars today"
     },
     {
       "name": "opencost/opencost",
       "desc": "Cost monitoring for Kubernetes workloads and cloud costs",
       "lang": "Go",
-      "total": "6,873",
-      "today": "0 stars today"
+      "total": "6,876",
+      "today": "1 star today"
     },
     {
       "name": "danielmiessler/Fabric",
       "desc": "Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.",
       "lang": "Go",
-      "total": "45,031",
-      "today": "12 stars today"
+      "total": "45,035",
+      "today": "10 stars today"
     },
     {
       "name": "89luca89/distrobox",
       "desc": "Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox",
       "lang": "Go",
-      "total": "13,343",
+      "total": "13,363",
       "today": "46 stars today"
     },
     {
       "name": "margbug01/OpenBar",
       "desc": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "lang": "Go",
-      "total": "1,082",
-      "today": "108 stars today"
+      "total": "1,113",
+      "today": "120 stars today"
     },
     {
       "name": "openbkn-ai/bkn-foundry",
       "desc": "BKN Foundry is the Ontology back-end foundation of OpenBKN. It transforms ontology-driven business semantics into runtime services: data, logic, actions, security governance, and observability.",
       "lang": "Go",
-      "total": "2,865",
-      "today": "76 stars today"
+      "total": "2,874",
+      "today": "68 stars today"
     },
     {
       "name": "go-git/go-git",
       "desc": "A highly extensible Git implementation in pure Go.",
       "lang": "Go",
-      "total": "7,885",
+      "total": "7,886",
       "today": "0 stars today"
     },
     {
       "name": "dagucloud/dagu",
       "desc": "Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from business logic. One binary, no database, runs on limited H/W resources. Alternative to Airflow / Cron / Job Scheduler.",
       "lang": "Go",
-      "total": "4,958",
-      "today": "25 stars today"
+      "total": "4,965",
+      "today": "24 stars today"
     },
     {
       "name": "gastownhall/gascity",
       "desc": "Orchestration-builder SDK for multi-agent coding workflows",
       "lang": "Go",
-      "total": "1,718",
+      "total": "1,722",
       "today": "3 stars today"
     },
     {
       "name": "karmada-io/karmada",
       "desc": "Open, Multi-Cloud, Multi-Cluster Kubernetes Orchestration",
       "lang": "Go",
-      "total": "5,800",
-      "today": "0 stars today"
+      "total": "5,802",
+      "today": "1 star today"
     },
     {
       "name": "sqlc-dev/sqlc",
       "desc": "Generate type-safe code from SQL",
       "lang": "Go",
-      "total": "18,679",
-      "today": "7 stars today"
+      "total": "18,686",
+      "today": "8 stars today"
     },
     {
       "name": "vllm-project/aibrix",
       "desc": "Cost-efficient and pluggable Infrastructure components for GenAI inference",
       "lang": "Go",
-      "total": "5,277",
+      "total": "5,279",
       "today": "2 stars today"
     }
   ],
@@ -509,64 +516,64 @@
       "name": "pydantic/monty",
       "desc": "A secure Python sandbox, written in Rust, for code written by AI.",
       "lang": "Rust",
-      "total": "10,438",
-      "today": "67 stars today"
+      "total": "10,469",
+      "today": "64 stars today"
     },
     {
       "name": "uutils/coreutils",
       "desc": "Cross-platform Rust rewrite of the GNU coreutils",
       "lang": "Rust",
-      "total": "24,571",
+      "total": "24,577",
       "today": "12 stars today"
     },
     {
       "name": "thisnick/agent-wechat",
       "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "lang": "Rust",
-      "total": "2,344",
-      "today": "1,142 stars today"
+      "total": "2,552",
+      "today": "1,183 stars today"
     },
     {
       "name": "huggingface/funes",
       "desc": "Durable, searchable memory of your past agent sessions.",
       "lang": "Rust",
-      "total": "1,640",
-      "today": "336 stars today"
+      "total": "1,701",
+      "today": "287 stars today"
     },
     {
       "name": "DerpcatMusic/KONTRA",
       "desc": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
       "lang": "Rust",
-      "total": "242",
-      "today": "65 stars today"
+      "total": "264",
+      "today": "60 stars today"
     },
     {
       "name": "influxdata/influxdb",
       "desc": "Scalable datastore for metrics, events, and real-time analytics",
       "lang": "Rust",
-      "total": "31,915",
-      "today": "7 stars today"
+      "total": "31,922",
+      "today": "8 stars today"
     },
     {
       "name": "flectar/mail",
       "desc": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "lang": "Rust",
-      "total": "5,654",
-      "today": "114 stars today"
+      "total": "5,711",
+      "today": "120 stars today"
     },
     {
       "name": "storytold/lightcraft",
       "desc": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
       "lang": "Rust",
-      "total": "17,333",
-      "today": "57 stars today"
+      "total": "17,355",
+      "today": "55 stars today"
     },
     {
       "name": "servo/servo",
       "desc": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "lang": "Rust",
-      "total": "39,201",
-      "today": "18 stars today"
+      "total": "39,220",
+      "today": "16 stars today"
     }
   ],
   "android": [
@@ -574,121 +581,121 @@
       "name": "2dust/v2rayNG",
       "desc": "A V2Ray client for Android, support Xray core and v2fly core",
       "lang": "Kotlin",
-      "total": "68,636",
-      "today": "+54",
-      "stars": 68636
+      "total": "68,661",
+      "today": "+25",
+      "stars": 68661
     },
     {
       "name": "termux/termux-app",
       "desc": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "lang": "Java",
-      "total": "68,036",
-      "today": "+65",
-      "stars": 68036
+      "total": "68,065",
+      "today": "+29",
+      "stars": 68065
     },
     {
       "name": "skylot/jadx",
       "desc": "Dex to Java decompiler",
       "lang": "Java",
-      "total": "52,490",
-      "today": "+15",
-      "stars": 52490
+      "total": "52,494",
+      "today": "+4",
+      "stars": 52494
     },
     {
       "name": "team-spotube/spotube",
       "desc": "🎧 Open source music streaming app! Available for both desktop & mobile!",
       "lang": "Kotlin",
-      "total": "51,596",
+      "total": "51,608",
       "today": "+12",
-      "stars": 51596
+      "stars": 51608
     },
     {
       "name": "lysine-dev/okhttp",
       "desc": "A meticulous HTTP client for the JVM, Android, and GraalVM.",
       "lang": "Kotlin",
-      "total": "47,149",
-      "today": "+1",
-      "stars": 47149
+      "total": "47,152",
+      "today": "+3",
+      "stars": 47152
     },
     {
       "name": "gkd-kit/gkd",
       "desc": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
       "lang": "Kotlin",
-      "total": "46,927",
-      "today": "+24",
-      "stars": 46927
+      "total": "46,940",
+      "today": "+13",
+      "stars": 46940
     },
     {
       "name": "android/architecture-samples",
       "desc": "A collection of samples to discuss and showcase different architectural tools and patterns for Android apps.",
       "lang": "Kotlin",
-      "total": "45,936",
-      "today": "+3",
-      "stars": 45936
+      "total": "45,937",
+      "today": "+1",
+      "stars": 45937
     },
     {
       "name": "lysine-dev/retrofit",
       "desc": "A type-safe HTTP client for Android and the JVM",
       "lang": "Java",
-      "total": "43,933",
-      "today": "+2",
-      "stars": 43933
+      "total": "43,934",
+      "today": "+1",
+      "stars": 43934
     },
     {
       "name": "TeamNewPipe/NewPipe",
       "desc": "A libre lightweight streaming front-end for Android.",
       "lang": "Java",
-      "total": "41,657",
-      "today": "+12",
-      "stars": 41657
+      "total": "41,673",
+      "today": "+16",
+      "stars": 41673
     },
     {
       "name": "PhilJay/MPAndroidChart",
       "desc": "A powerful 🚀 Android chart view / graph view library, supporting line- bar- pie- radar- bubble- and candlestick charts as well as scaling, panning and animations.",
       "lang": "Kotlin",
-      "total": "38,171",
+      "total": "38,170",
       "today": "",
-      "stars": 38171
+      "stars": 38170
     },
     {
       "name": "yuliskov/SmartTube",
       "desc": "Browse media content with your own rules on Android TV",
       "lang": "Java",
-      "total": "37,618",
-      "today": "+22",
-      "stars": 37618
+      "total": "37,629",
+      "today": "+11",
+      "stars": 37629
     },
     {
       "name": "shadowsocks/shadowsocks-android",
       "desc": "A shadowsocks client for Android",
       "lang": "Kotlin",
-      "total": "36,915",
-      "today": "+2",
-      "stars": 36915
+      "total": "36,916",
+      "today": "+1",
+      "stars": 36916
     },
     {
       "name": "airbnb/lottie-android",
       "desc": "Render After Effects animations natively on Android and iOS, Web, and React Native",
       "lang": "Java",
-      "total": "35,819",
+      "total": "35,820",
       "today": "+1",
-      "stars": 35819
+      "stars": 35820
     },
     {
       "name": "zxing/zxing",
       "desc": "ZXing (\"Zebra Crossing\") barcode scanning library for Java, Android",
       "lang": "Java",
-      "total": "34,414",
-      "today": "",
-      "stars": 34414
+      "total": "34,415",
+      "today": "+1",
+      "stars": 34415
     },
     {
       "name": "Blankj/AndroidUtilCode",
       "desc": ":fire: Android developers should collect the following utils(updating).",
       "lang": "Java",
-      "total": "33,570",
-      "today": "",
-      "stars": 33570
+      "total": "33,571",
+      "today": "+1",
+      "stars": 33571
     }
   ]
 }

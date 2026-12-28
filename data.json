@@ -1,150 +1,21 @@
 {
-  "lastUpdate": "2026-12-28 01:57",
-  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
+  "lastUpdate": "2026-12-28 12:25",
+  "summary": "榜单已更新 · 1 个新项目上榜",
   "isFirst": false,
   "newRepos": [
     {
-      "name": "Panniantong/Agent-Reach",
-      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "lang": "Python",
-      "total": "126,325",
-      "today": "1,925 stars today",
+      "name": "agegr/pi-web",
+      "desc": "Web UI for the pi coding agent",
+      "lang": "TypeScript",
+      "total": "9,603",
+      "today": "200 stars today",
       "board": "total"
-    },
-    {
-      "name": "HeyPuter/everything",
-      "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "lang": "JavaScript",
-      "total": "13,865",
-      "today": "1,465 stars today",
-      "board": "total"
-    },
-    {
-      "name": "thisnick/agent-wechat",
-      "desc": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "lang": "Rust",
-      "total": "2,344",
-      "today": "1,142 stars today",
-      "board": "rust"
-    },
-    {
-      "name": "huggingface/funes",
-      "desc": "Durable, searchable memory of your past agent sessions.",
-      "lang": "Rust",
-      "total": "1,640",
-      "today": "336 stars today",
-      "board": "rust"
-    },
-    {
-      "name": "openai/whisper",
-      "desc": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "lang": "Python",
-      "total": "116,125",
-      "today": "249 stars today",
-      "board": "total"
-    },
-    {
-      "name": "yushui2022/Moltskin-Browser",
-      "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "lang": "Python",
-      "total": "1,006",
-      "today": "227 stars today",
-      "board": "total"
-    },
-    {
-      "name": "NVIDIA/warp",
-      "desc": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "lang": "Python",
-      "total": "7,940",
-      "today": "208 stars today",
-      "board": "total"
-    },
-    {
-      "name": "goldmansachs/gs-quant",
-      "desc": "Python toolkit for quantitative finance",
-      "lang": "Python",
-      "total": "15,174",
-      "today": "163 stars today",
-      "board": "python"
     }
   ],
-  "movers": [
-    {
-      "name": "apache/pulsar",
-      "desc": "Apache Pulsar - distributed pub-sub messaging system",
-      "lang": "Java",
-      "total": "15,420",
-      "today": "5 stars today",
-      "board": "java",
-      "up": 10
-    },
-    {
-      "name": "yushui2022/Moltskin-Browser",
-      "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "lang": "Python",
-      "total": "1,006",
-      "today": "227 stars today",
-      "board": "python",
-      "up": 9
-    },
-    {
-      "name": "opendatalab/MinerU",
-      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "lang": "Python",
-      "total": "86,988",
-      "today": "962 stars today",
-      "board": "total",
-      "up": 8
-    },
-    {
-      "name": "sergebulaev/linkedin-skills",
-      "desc": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "lang": "Python",
-      "total": "7,845",
-      "today": "679 stars today",
-      "board": "total",
-      "up": 7
-    },
-    {
-      "name": "MorpheApp/morphe-patches",
-      "desc": "Morphe Patches",
-      "lang": "Java",
-      "total": "5,902",
-      "today": "34 stars today",
-      "board": "java",
-      "up": 7
-    },
-    {
-      "name": "uutils/coreutils",
-      "desc": "Cross-platform Rust rewrite of the GNU coreutils",
-      "lang": "Rust",
-      "total": "24,571",
-      "today": "12 stars today",
-      "board": "rust",
-      "up": 4
-    },
-    {
-      "name": "apache/skywalking",
-      "desc": "APM, Application Performance Monitoring System",
-      "lang": "Java",
-      "total": "25,053",
-      "today": "1 star today",
-      "board": "java",
-      "up": 3
-    },
-    {
-      "name": "google-gemini/demolab",
-      "desc": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "lang": "JavaScript",
-      "total": "11,175",
-      "today": "505 stars today",
-      "board": "total",
-      "up": 2
-    }
-  ],
+  "movers": [],
   "errors": [],
   "boardCounts": {
-    "total": 12,
+    "total": 13,
     "python": 17,
     "java": 22,
     "go": 20,
