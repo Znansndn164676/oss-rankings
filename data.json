@@ -1,25 +1,127 @@
 {
-  "lastUpdate": "2026-12-29 13:41",
-  "summary": "榜单已更新 · 1 个新项目上榜",
+  "lastUpdate": "2026-12-30 03:50",
+  "summary": "榜单已更新 · 8 个新项目上榜、5 个项目排名上升",
   "isFirst": false,
   "newRepos": [
     {
-      "name": "DenisSergeevitch/ex-ussr-kinship-research",
-      "desc": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+      "name": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "lang": "Shell",
+      "total": "360,568",
+      "today": "1,073 stars today",
+      "board": "total"
+    },
+    {
+      "name": "HeyPuter/everything",
+      "desc": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "lang": "JavaScript",
+      "total": "17,144",
+      "today": "865 stars today",
+      "board": "total"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "lang": "Rust",
+      "total": "132,841",
+      "today": "528 stars today",
+      "board": "total"
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "lang": "Rust",
+      "total": "4,284",
+      "today": "452 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "lang": "Python",
-      "total": "3,741",
-      "today": "126 stars today",
+      "total": "87,442",
+      "today": "448 stars today",
+      "board": "python"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "lang": "Python",
+      "total": "277,386",
+      "today": "365 stars today",
+      "board": "total"
+    },
+    {
+      "name": "infiniflow/ragflow",
+      "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "lang": "Go",
+      "total": "96,572",
+      "today": "273 stars today",
+      "board": "total"
+    },
+    {
+      "name": "usestrix/strix",
+      "desc": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "lang": "Python",
+      "total": "83,225",
+      "today": "268 stars today",
       "board": "python"
     }
   ],
-  "movers": [],
+  "movers": [
+    {
+      "name": "apache/fineract",
+      "desc": "Apache Fineract",
+      "lang": "Java",
+      "total": "2,780",
+      "today": "3 stars today",
+      "board": "java",
+      "up": 15
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "lang": "Python",
+      "total": "46,082",
+      "today": "861 stars today",
+      "board": "python",
+      "up": 6
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "lang": "Go",
+      "total": "57,955",
+      "today": "1,653 stars today",
+      "board": "go",
+      "up": 3
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "lang": "Python",
+      "total": "30,024",
+      "today": "2,514 stars today",
+      "board": "total",
+      "up": 2
+    },
+    {
+      "name": "Panniantong/Agent-Reach",
+      "desc": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "lang": "Python",
+      "total": "130,056",
+      "today": "1,682 stars today",
+      "board": "total",
+      "up": 2
+    }
+  ],
   "errors": [],
   "boardCounts": {
     "total": 11,
     "python": 15,
-    "java": 21,
-    "go": 16,
-    "rust": 9,
+    "java": 20,
+    "go": 17,
+    "rust": 10,
     "android": 15
   }
 }
