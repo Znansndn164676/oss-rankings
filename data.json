@@ -1,62 +1,154 @@
 {
-  "lastUpdate": "2026-12-31 12:47",
-  "summary": "榜单已更新 · 5 个项目排名上升",
+  "lastUpdate": "2027-01-01 03:44",
+  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
   "isFirst": false,
-  "newRepos": [],
+  "newRepos": [
+    {
+      "name": "shinyobjectz/raea",
+      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "lang": "TypeScript",
+      "total": "9,351",
+      "today": "430 stars today",
+      "board": "total"
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "desc": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "lang": "Python",
+      "total": "88,189",
+      "today": "403 stars today",
+      "board": "total"
+    },
+    {
+      "name": "google/osv-scanner",
+      "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "lang": "Go",
+      "total": "12,319",
+      "today": "310 stars today",
+      "board": "go"
+    },
+    {
+      "name": "t8y2/motty",
+      "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "lang": "Go",
+      "total": "6,488",
+      "today": "304 stars today",
+      "board": "go"
+    },
+    {
+      "name": "LadybirdBrowser/ladybird",
+      "desc": "Truly independent web browser",
+      "lang": "Rust",
+      "total": "73,314",
+      "today": "265 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "desc": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "lang": "Python",
+      "total": "79,218",
+      "today": "243 stars today",
+      "board": "python"
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "desc": "Build voice agents with open-source models",
+      "lang": "Python",
+      "total": "14,345",
+      "today": "214 stars today",
+      "board": "python"
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "desc": "See, listen, and speak while thinking and acting.",
+      "lang": "Python",
+      "total": "27,981",
+      "today": "208 stars today",
+      "board": "total"
+    }
+  ],
   "movers": [
     {
-      "name": "unslothai/unsloth",
-      "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "lang": "Python",
-      "total": "86,072",
-      "today": "175 stars today",
-      "board": "python",
-      "up": 1
-    },
-    {
-      "name": "earthtojake/text-to-cad",
-      "desc": "Design physical products with AI",
-      "lang": "Python",
-      "total": "29,640",
-      "today": "68 stars today",
-      "board": "python",
-      "up": 1
-    },
-    {
-      "name": "psf/black",
-      "desc": "The uncompromising Python code formatter",
-      "lang": "Python",
-      "total": "42,372",
-      "today": "5 stars today",
-      "board": "python",
-      "up": 1
-    },
-    {
-      "name": "NVIDIA/SkillSpector",
-      "desc": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
-      "lang": "Python",
-      "total": "31,275",
-      "today": "125 stars today",
-      "board": "python",
-      "up": 1
-    },
-    {
-      "name": "rlaope/oh-my-hermes",
-      "desc": "⚚ The coding agent, memory and desktop built for hermes",
-      "lang": "Python",
-      "total": "6,980",
+      "name": "TelegramMessenger/Telegram-Android",
+      "desc": "Telegram for Android source",
+      "lang": "Java",
+      "total": "30,902",
       "today": "26 stars today",
-      "board": "python",
-      "up": 1
+      "board": "java",
+      "up": 13
+    },
+    {
+      "name": "jiwoochris/artex-global",
+      "desc": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
+      "lang": "Go",
+      "total": "7,065",
+      "today": "33 stars today",
+      "board": "go",
+      "up": 9
+    },
+    {
+      "name": "longbridge/nsh",
+      "desc": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
+      "lang": "Rust",
+      "total": "6,152",
+      "today": "96 stars today",
+      "board": "rust",
+      "up": 9
+    },
+    {
+      "name": "floci-io/floci",
+      "desc": "Light, fluffy, and always free - The AWS Local Emulator alternative",
+      "lang": "Java",
+      "total": "32,776",
+      "today": "11 stars today",
+      "board": "java",
+      "up": 8
+    },
+    {
+      "name": "opendatalab/MinerU",
+      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "lang": "Python",
+      "total": "90,442",
+      "today": "971 stars today",
+      "board": "total",
+      "up": 6
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "lang": "TypeScript",
+      "total": "227,218",
+      "today": "1,192 stars today",
+      "board": "total",
+      "up": 5
+    },
+    {
+      "name": "thtbee/nectarlink",
+      "desc": "Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.",
+      "lang": "Rust",
+      "total": "11,565",
+      "today": "128 stars today",
+      "board": "rust",
+      "up": 5
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "lang": "Rust",
+      "total": "7,558",
+      "today": "1,777 stars today",
+      "board": "total",
+      "up": 3
     }
   ],
   "errors": [],
   "boardCounts": {
-    "total": 16,
-    "python": 15,
-    "java": 18,
-    "go": 19,
-    "rust": 14,
+    "total": 11,
+    "python": 17,
+    "java": 17,
+    "go": 20,
+    "rust": 9,
     "android": 15
   }
 }
