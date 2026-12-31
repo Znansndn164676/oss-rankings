@@ -1,151 +1,59 @@
 {
-  "lastUpdate": "2026-12-31 03:21",
-  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
+  "lastUpdate": "2026-12-31 12:47",
+  "summary": "榜单已更新 · 5 个项目排名上升",
   "isFirst": false,
-  "newRepos": [
-    {
-      "name": "cursor/plugins",
-      "desc": "Cursor plugin specification and official plugins",
-      "lang": "TypeScript",
-      "total": "32,387",
-      "today": "2,631 stars today",
-      "board": "total"
-    },
-    {
-      "name": "physicsdolphin/nv-uefi-unlocker",
-      "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "lang": "Rust",
-      "total": "5,626",
-      "today": "1,217 stars today",
-      "board": "total"
-    },
-    {
-      "name": "togg53192-cmd/jailbreaks",
-      "desc": "LIST OF ALL MY JAILBREAKS",
-      "lang": "",
-      "total": "32,757",
-      "today": "1,158 stars today",
-      "board": "total"
-    },
-    {
-      "name": "yushui2022/Moltskin-Browser",
-      "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "lang": "Python",
-      "total": "2,718",
-      "today": "600 stars today",
-      "board": "total"
-    },
-    {
-      "name": "obra/superpowers",
-      "desc": "An agentic skills framework & software development methodology that works.",
-      "lang": "Shell",
-      "total": "346,011",
-      "today": "584 stars today",
-      "board": "total"
-    },
-    {
-      "name": "firecrawl/firecrawl",
-      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "lang": "TypeScript",
-      "total": "226,188",
-      "today": "504 stars today",
-      "board": "total"
-    },
-    {
-      "name": "OpenBMB/VoxCPM",
-      "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "lang": "Python",
-      "total": "46,569",
-      "today": "487 stars today",
-      "board": "total"
-    },
-    {
-      "name": "opendatalab/MinerU",
-      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "lang": "Python",
-      "total": "89,548",
-      "today": "487 stars today",
-      "board": "total"
-    }
-  ],
+  "newRepos": [],
   "movers": [
     {
-      "name": "egoist/mygo",
-      "desc": "Develop desktop apps with native UI or web frontend in Go",
-      "lang": "Go",
-      "total": "9,133",
-      "today": "57 stars today",
-      "board": "go",
-      "up": 11
+      "name": "unslothai/unsloth",
+      "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "total": "86,072",
+      "today": "175 stars today",
+      "board": "python",
+      "up": 1
     },
     {
-      "name": "langchain4j/langchain4j",
-      "desc": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
-      "lang": "Java",
-      "total": "13,581",
+      "name": "earthtojake/text-to-cad",
+      "desc": "Design physical products with AI",
+      "lang": "Python",
+      "total": "29,640",
+      "today": "68 stars today",
+      "board": "python",
+      "up": 1
+    },
+    {
+      "name": "psf/black",
+      "desc": "The uncompromising Python code formatter",
+      "lang": "Python",
+      "total": "42,372",
       "today": "5 stars today",
-      "board": "java",
-      "up": 9
-    },
-    {
-      "name": "opendatalab/MinerU",
-      "desc": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "lang": "Python",
-      "total": "89,549",
-      "today": "487 stars today",
       "board": "python",
-      "up": 8
+      "up": 1
     },
     {
-      "name": "Leviidev/Husk",
-      "desc": "Run Android on iOS. Natively or Emulated.",
-      "lang": "Java",
-      "total": "3,937",
-      "today": "15 stars today",
-      "board": "java",
-      "up": 8
-    },
-    {
-      "name": "OpenBMB/VoxCPM",
-      "desc": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "name": "NVIDIA/SkillSpector",
+      "desc": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "lang": "Python",
-      "total": "46,570",
-      "today": "487 stars today",
+      "total": "31,275",
+      "today": "125 stars today",
       "board": "python",
-      "up": 6
+      "up": 1
     },
     {
-      "name": "yushui2022/Moltskin-Browser",
-      "desc": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+      "name": "rlaope/oh-my-hermes",
+      "desc": "⚚ The coding agent, memory and desktop built for hermes",
       "lang": "Python",
-      "total": "2,719",
-      "today": "600 stars today",
+      "total": "6,980",
+      "today": "26 stars today",
       "board": "python",
-      "up": 6
-    },
-    {
-      "name": "0x4m4/hexstrike-ai",
-      "desc": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "lang": "Python",
-      "total": "17,482",
-      "today": "201 stars today",
-      "board": "python",
-      "up": 6
-    },
-    {
-      "name": "mattpocock/skills",
-      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
-      "lang": "Shell",
-      "total": "362,163",
-      "today": "1,703 stars today",
-      "board": "total",
-      "up": 5
+      "up": 1
     }
   ],
   "errors": [],
   "boardCounts": {
     "total": 16,
-    "python": 16,
+    "python": 15,
     "java": 18,
     "go": 19,
     "rust": 14,
