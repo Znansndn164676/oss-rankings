@@ -1,16 +1,154 @@
 {
-  "lastUpdate": "2027-01-01 13:02",
-  "summary": "榜单已更新 · 暂无明显变化",
+  "lastUpdate": "2027-01-02 03:43",
+  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
   "isFirst": false,
-  "newRepos": [],
-  "movers": [],
+  "newRepos": [
+    {
+      "name": "kajisho5/ffmpeg-skill",
+      "desc": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+      "lang": "Rust",
+      "total": "20,058",
+      "today": "429 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "DavidHDev/react-bits",
+      "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "lang": "JavaScript",
+      "total": "56,481",
+      "today": "374 stars today",
+      "board": "total"
+    },
+    {
+      "name": "Tencent/WeKnora",
+      "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "lang": "Go",
+      "total": "40,693",
+      "today": "272 stars today",
+      "board": "go"
+    },
+    {
+      "name": "unslothai/unsloth",
+      "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "total": "86,510",
+      "today": "244 stars today",
+      "board": "total"
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "desc": "Build voice agents with open-source models",
+      "lang": "Python",
+      "total": "14,646",
+      "today": "225 stars today",
+      "board": "total"
+    },
+    {
+      "name": "FortoGraphy/prism-download-manager",
+      "desc": "Free, open-source IDM alternative for Windows, macOS and Linux, now also for Android and iPhone (beta) — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
+      "lang": "Rust",
+      "total": "8,787",
+      "today": "225 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "s1dashu/quiet-md",
+      "desc": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+      "lang": "Rust",
+      "total": "5,413",
+      "today": "190 stars today",
+      "board": "rust"
+    },
+    {
+      "name": "jazzenchen/agent-hud-open",
+      "desc": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+      "lang": "Rust",
+      "total": "2,660",
+      "today": "179 stars today",
+      "board": "rust"
+    }
+  ],
+  "movers": [
+    {
+      "name": "NationalSecurityAgency/ghidra",
+      "desc": "Ghidra is a software reverse engineering (SRE) framework",
+      "lang": "Java",
+      "total": "104,633",
+      "today": "113 stars today",
+      "board": "java",
+      "up": 12
+    },
+    {
+      "name": "unslothai/unsloth",
+      "desc": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "lang": "Python",
+      "total": "86,510",
+      "today": "244 stars today",
+      "board": "python",
+      "up": 11
+    },
+    {
+      "name": "physicsdolphin/nv-uefi-unlocker",
+      "desc": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+      "lang": "Rust",
+      "total": "9,226",
+      "today": "1,568 stars today",
+      "board": "total",
+      "up": 9
+    },
+    {
+      "name": "t8y2/motty",
+      "desc": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "lang": "Go",
+      "total": "6,829",
+      "today": "160 stars today",
+      "board": "go",
+      "up": 8
+    },
+    {
+      "name": "google/osv-scanner",
+      "desc": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "lang": "Go",
+      "total": "12,544",
+      "today": "160 stars today",
+      "board": "go",
+      "up": 6
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "desc": "See, listen, and speak while thinking and acting.",
+      "lang": "Python",
+      "total": "28,301",
+      "today": "365 stars today",
+      "board": "total",
+      "up": 5
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "desc": "Build voice agents with open-source models",
+      "lang": "Python",
+      "total": "14,647",
+      "today": "225 stars today",
+      "board": "python",
+      "up": 5
+    },
+    {
+      "name": "firecrawl/firecrawl",
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "lang": "TypeScript",
+      "total": "228,143",
+      "today": "912 stars today",
+      "board": "total",
+      "up": 3
+    }
+  ],
   "errors": [],
   "boardCounts": {
-    "total": 11,
-    "python": 16,
-    "java": 17,
+    "total": 15,
+    "python": 15,
+    "java": 16,
     "go": 20,
-    "rust": 9,
+    "rust": 16,
     "android": 15
   }
 }
