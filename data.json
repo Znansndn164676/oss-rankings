@@ -1,16 +1,154 @@
 {
-  "lastUpdate": "2027-01-02 12:37",
-  "summary": "榜单已更新 · 暂无明显变化",
+  "lastUpdate": "2027-01-03 02:09",
+  "summary": "榜单已更新 · 8 个新项目上榜、8 个项目排名上升",
   "isFirst": false,
-  "newRepos": [],
-  "movers": [],
+  "newRepos": [
+    {
+      "name": "storytold/craft-anything",
+      "desc": "Craft Anything: understand how any software works, and craft your own.",
+      "lang": "Rust",
+      "total": "59,291",
+      "today": "848 stars today",
+      "board": "total"
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "desc": "Hindsight: Agent Memory That Learns",
+      "lang": "Python",
+      "total": "79,593",
+      "today": "780 stars today",
+      "board": "python"
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "desc": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "lang": "TypeScript",
+      "total": "10,939",
+      "today": "616 stars today",
+      "board": "total"
+    },
+    {
+      "name": "anefzaoui/misterdownloadmanager",
+      "desc": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "lang": "Rust",
+      "total": "29,561",
+      "today": "383 stars today",
+      "board": "total"
+    },
+    {
+      "name": "stanfordnlp/dspy",
+      "desc": "DSPy: The framework for programming—not prompting—language models",
+      "lang": "Python",
+      "total": "40,355",
+      "today": "364 stars today",
+      "board": "total"
+    },
+    {
+      "name": "CloakHQ/CloakBrowser",
+      "desc": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "lang": "Python",
+      "total": "36,704",
+      "today": "169 stars today",
+      "board": "python"
+    },
+    {
+      "name": "armanlife/arman-vpn-client",
+      "desc": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "lang": "Go",
+      "total": "3,734",
+      "today": "166 stars today",
+      "board": "go"
+    },
+    {
+      "name": "juspay/hyperswitch",
+      "desc": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+      "lang": "Rust",
+      "total": "47,627",
+      "today": "157 stars today",
+      "board": "rust"
+    }
+  ],
+  "movers": [
+    {
+      "name": "binwiederhier/ntfy",
+      "desc": "Send push notifications to your phone or desktop using PUT/POST",
+      "lang": "Go",
+      "total": "36,895",
+      "today": "191 stars today",
+      "board": "go",
+      "up": 17
+    },
+    {
+      "name": "NVIDIA/SkillEvaluator",
+      "desc": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+      "lang": "Python",
+      "total": "6,402",
+      "today": "783 stars today",
+      "board": "total",
+      "up": 11
+    },
+    {
+      "name": "google/guava",
+      "desc": "Google core libraries for Java",
+      "lang": "Java",
+      "total": "51,946",
+      "today": "3 stars today",
+      "board": "java",
+      "up": 9
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "desc": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "lang": "Go",
+      "total": "9,388",
+      "today": "403 stars today",
+      "board": "total",
+      "up": 8
+    },
+    {
+      "name": "TelegramMessenger/Telegram-Android",
+      "desc": "Telegram for Android source",
+      "lang": "Java",
+      "total": "30,939",
+      "today": "25 stars today",
+      "board": "java",
+      "up": 7
+    },
+    {
+      "name": "soxoj/maigret",
+      "desc": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "lang": "Python",
+      "total": "44,347",
+      "today": "832 stars today",
+      "board": "total",
+      "up": 6
+    },
+    {
+      "name": "stanfordnlp/dspy",
+      "desc": "DSPy: The framework for programming—not prompting—language models",
+      "lang": "Python",
+      "total": "40,356",
+      "today": "364 stars today",
+      "board": "python",
+      "up": 5
+    },
+    {
+      "name": "Tencent/WeKnora",
+      "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "lang": "Go",
+      "total": "40,773",
+      "today": "278 stars today",
+      "board": "go",
+      "up": 4
+    }
+  ],
   "errors": [],
   "boardCounts": {
     "total": 15,
     "python": 15,
-    "java": 16,
+    "java": 17,
     "go": 20,
-    "rust": 16,
+    "rust": 14,
     "android": 15
   }
 }
